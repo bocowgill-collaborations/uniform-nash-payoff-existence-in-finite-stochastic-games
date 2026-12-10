@@ -13,6 +13,7 @@ Does every finite stochastic game with publicly observed states and actions have
 | Check the quantifiers, model, or literature | [Target and sources](docs/target-and-sources.md) |
 | Find a proved result and see exactly what Lean checks | [Results and verification](docs/results.md) |
 | Pick up the latest existence and obstruction tests | [December 10 results and open step](docs/frontier.md#the-december-10-tests) |
+| Study singleton quitting incentives or learn why a deadline can fail | [Quitting opportunities and deadline selection](docs/frontier.md#quitting-opportunities-and-deadline-selection) |
 | Continue the original proof by timeout reduction | [Minimum-timeout route and failure witnesses](docs/timeout-route.md) |
 | Find the status and dependencies of another line of work | [Research map](docs/research-map.md) |
 | Replay a Lean lemma or a finite calculation | [Reproduction guide](docs/reproduce.md) |
