@@ -17,7 +17,9 @@ Choose $T$ so $q=\Pr(\min_iD_i>T)\le \eta/\Delta+\eta$. The prescribed terminal 
 
 **Proof of sufficiency.** The first alternative gives perpetual continuation. In the second let $x$ be such a finite profile, with regret $a$, and let $z_i$ be the probability that player $i$ has no planned quit by $T$. Write $q=\prod_i z_i$. Choose $j$ with smallest $z_j$. If timeout occurs, prescribe an $h$-minmax punishment of $j$. Its terminal best response is at most $m_j+h$. For every other deviator $i$, the probability of reaching timeout is at most $u_i=\prod_{k\ne i}z_k$. Since $u_i\le z_j\le z_i$, we have $u_i^2\le q$. The honest payoff changes by at most $Rq$. Thus the unrestricted terminal regret is at most $a+h+R(\sqrt q+q)$, including the case of coinciding smallest survivals, $q=0$, and a single player. Use terminal-to-Cesàro transfer and compactness of payoff vectors. ∎
 
-**Why the exact equilibria do not suffice.** Use the first [four-player table](four-player-test.md). Here $m_i=c_i=-1$. Waiting guarantees at least $-1$ regardless of the terminal coalition. A nonpartner rival with negative joining adjustment can quit immediately and certainly, so the best against those opponents is $-1$.
+## Why the exact equilibria do not suffice
+
+Use the first [four-player table](four-player-test.md). Here $m_i=c_i=-1$. Waiting guarantees at least $-1$ regardless of the terminal coalition. A nonpartner rival with negative joining adjustment can quit immediately and certainly, so the best against those opponents is $-1$.
 
 At any reached date in an exact finite Nash equilibrium no player $j$ quits with certainty. Otherwise every player except $j$ and its successor has a joining adjustment at most $-30+10<0$ and must continue. The successor therefore strictly prefers to quit. Facing a certain successor, $j$ now strictly prefers to continue. All these comparisons concern immediate absorption under either choice of the tested player. Off-path promises cannot change them.
 
