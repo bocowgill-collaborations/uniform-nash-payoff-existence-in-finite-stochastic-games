@@ -1,0 +1,41 @@
+# Purifying continuation menus at a positive timeout minimum
+
+A reduced minimum $q_*>0$ concerns the infimum of honest timeout over finite terminal programs with vanishing regret. A fixed reduction asks for regret tending to zero and timeout at most $q_*-\delta$ for one $\delta>0$. Timeout at a physical state pays its original comparison floor $m$. A uniformly small upper bound on the sum of regret and timeout does not isolate regret when the permitted timeout stays positive. The next two tests do. They apply to the [reduced terminal programs](full-game-obstruction.md) and to the canonical good-leaf programs in the [finite-tree theorem](full-game-ceiling-certificates.md), with the corresponding choice of floor. All leaf rewards are in $[-M,M]^n$.
+
+## Freezing low-variation draws while retaining a fixed saving
+
+Let $c$ denote the root vector of canonical unilateral best-reply ceilings, $u$ honest payoff, $r=\sum_i(c_i-u_i)$ and $q$ honest timeout in a finite tree with public draws. Write $V$ for the honest sum of expected squared changes in the best-reply vector at draws. Given $b>0$, put $p=V/b^2$ and $K=r+nb+2nMp$. If $0<K<1$, there is an ordinary tree with canonical regret sum at most $\sqrt K$, honest payoff within $b+\sqrt K$ of $c$ in sup norm, and timeout at most
+
+$$ (q+p)/(1-\sqrt K). $$
+
+Use the [draw alarm](removing-public-ceiling-variation.md) with bound $b$. For every fixed pre-sampled tape $\xi$, its root ceiling is bounded above by $c+b\mathbf1$, even along deviations. With $u^\xi$ the honest comparison vector, $R_\xi=\sum_i(c_i+b-u_i^\xi)\ge0$ has expectation at most $K$, because the probability of an honest alarm is at most $p$. Mean timeout is at most $q+p$. The tapes with $R_\xi\le\sqrt K$ have probability at least $1-\sqrt K$, so at least one of them satisfies the timeout bound. Each component of its honest vector is between $c_i+b-\sqrt K$ and $c_i+b$. If the mean deficit is zero, use a tape of at most average timeout. Taking $b$ tending to zero with $V/b^2\to0$ proves the claim along sequences. Consequently any publicly split improvement by a fixed amount at a genuine ordinary minimum and with vanishing regret has public variation bounded away from zero along its tail. This is also valid if payoff convergence to a specified root is required. A spread of small increments need not have small total variation in the squared-increment sense used here. The required estimate is the sum over all honest draws.
+
+## Actual child menus and binding deviations
+
+Fix a finite ordinary parent to a stopping line of public histories $z$. Write $\pi_z$ for its honest masses, including zeros. At each such history take a finite nonempty menu of actual finite child programs $k$ with honest vector $u_{zk}$, timeout $q_{zk}$, and canonical ceiling $D_{zk}\ge m(s_z)$. A public draw at $z$ uses probabilities $\theta_{zk}$ and is observed before child play. Let $c_i$ be the root best-response ceiling for the proposed lotteries, $e=\sum_i(c_i-U_i)$ their aggregate regret and $Q$ their timeout. The following program gives a second sufficient condition. It permits positive public variation.
+
+For each player and each pure contingent parent deviation $a$, its maximal root payoff is affine in $\theta$ and equals
+
+$$ H_{ia}(\theta)=A_{ia}+\sum_z\mu_{ia}(z)\sum_k\theta_{zk}D_{zk,i}.$$
+
+Here the reach mass $\mu_{ia}$ is under the fixed rival products and physical transition. The constant includes terminal branches outside the stopping line. Backward induction allows an optimal response in each publicly selected child. There are finitely many pure plans, and randomizing or choosing adaptively in the parent cannot exceed their maximum. Honest payoff $U_i(\theta)$ and timeout $Q(\theta)$ are affine with the honest reach masses. Impose $H_{ia}(\theta)\le c_i$ and the product-of-simplexes restrictions. Minimize
+
+$$ Q(\theta)+L\sum_i(c_i-U_i(\theta)),\qquad L>0.$$
+
+The original lottery is feasible. At an optimal vertex $\theta^*$ the timeout is at most $Q+Le$ and the sum of honest deficits is at most $Q/L+e$, since each $c_i-U_i(\theta^*)$ is nonnegative. Let $F$ be the set of stopping histories with two or more positive child probabilities at the vertex and $a_F=\sum_{z\in F}\pi_z$. Keep the unique selected child at the other histories and use a timeout at $s_z$ at each history in $F$. No unilateral ceiling increases because every replaced child ceiling dominates $m(s_z)$, even on histories that a deviator can force. Honest coordinate changes are at most $2Ma_F$, and honest timeout increases by at most $a_F$. Thus the resulting ordinary program satisfies
+
+$$ q'\le Q+Le+a_F,\qquad \sum_i(D'_i-u'_i)\le Q/L+e+2nMa_F.$$
+
+Its honest vector is within $Q/L+e+2Ma_F$ of $c$ coordinatewise in sup norm. Choosing $L\to\infty$, $Le\to0$ gives a fixed ordinary saving if the proposed public programs save a fixed amount with vanishing regret and $a_F\to0$. This argument uses actual child ceilings and the comparison-timeout rule. The final physical implementation with punishments is invoked only after timeout tends to zero or a distinct physical continuation is proved.
+
+For an a priori bound on $F$, restrict the binding deviation rows of this linear program to tangent directions of the product of simplexes (zero sum at each history). If their rank is at most $d$, then $|F|\le\sum_z(|\operatorname{supp}\theta_z^*|-1)\le d$. Indeed, above that dimension a nonzero direction supported on positive coordinates preserves all active equations, and a small displacement of either sign remains feasible, contradicting extremality. The sum of the $d$ largest honest masses consequently bounds $a_F$. No assertion that $d$ is bounded independently of parent length is available. A measured or structural bound on the rank of all deviation rows also suffices. The linear objective adds no binding row.
+
+## Why arbitrarily small honest atoms do not suffice
+
+Player 1 chooses a label. The honest prescription is uniform on $K$ labels, each leading to the same two-player coordination game. Matched A actions pay $(1,0)$ forever, matched B actions pay $(0,1)$, and mismatches pay $(0,0)$. Each matching profile is an actual equilibrium continuation. The successor floors are zero. Write $p_j$ for the probability of selecting the first continuation on label $j$. At proposed caps $(1/2,1/2)$ player 1 can force any label, so $p_j\le1/2$ at every label. Player 2 can receive at least the honest average $K^{-1}\sum_j(1-p_j)$, forcing $p_j=1/2$ everywhere. The only feasible menu selection is fractional on total honest mass one, even as $1/K$ tends to zero.
+
+The same obstruction with arbitrarily many histories occurs in a *single* fixed finite game. Give player 1 a live communication state with two self-loops marked 0 and 1 and an Advance move to the coordination state, and zero live rewards. At prefix depth $k$ prescribe $k$ independent fair bits followed by Advance. Unexpected early Advance or failure to advance receives a comparison timeout at its current successor. Both states have zero original floors for each player (in the coordination game the opponent of player 1 can always choose B, and the opponent of player 2 can always choose A). An unintended early Advance gives no improvement in this finite test. On the $2^k$ intended histories each word can be forced by player 1 and the same argument applies. The underlying physical game admits either coordinated pure continuation, with perpetual zero-payoff delay unprofitable. This example challenges a proof at fixed menus and prescribed caps. It supplies no counterexample to the free existence assertion, and it does not show that such price rigidity survives at a genuinely unsolved component.
+
+## Remaining implication
+
+At the least timeout of the reduced game one must still produce actual useful continuation menus and either control their public variation or show that their binding-deviation rows permit a small exceptional honest mass. Shifting the root payoff to relax the binding comparisons is allowed by the free problem. The fixed-game example explains why any proof doing this must use that freedom or physical structure beyond the stopping line. The vertex proof and the rank obstruction were independently reconstructed on paper. No new Lean verification is claimed.
