@@ -65,3 +65,5 @@ python3 scripts/check_handoff.py
 ```
 
 This checks local Markdown file links and the source hashes behind the archived successful Lean runs. It does not retrieve external links or run Lean or a solver.
+
+For the six-player cyclic-pair matrix, pass `--source archive/CyclicPairCollisionMatrix.lean` to the same runner with the prebuilt project specified above. The theorem excludes every nonzero real input satisfying all six nonnegativity and complementarity inequalities. Its transitive axioms are `propext`, `Classical.choice` and `Quot.sound`. [Replay record](../archive/cyclic_pair_r0_replay.jsonl)

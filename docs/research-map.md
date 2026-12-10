@@ -25,3 +25,5 @@ The [frozen target](target-and-sources.md) fixes the definitions and quantifiers
 - [December 10 work](frontier.md#the-december-10-tests) extends protected-anchor elimination, gives an explicit failure of action deletion, and constrains persistent timeouts using the conditional law of the terminal label.
 
 The underlying notes include proofs, independent reconstructions, candidate constructions, and examples that disprove a proposed implication. A paper proof has the scope stated in its source. A Lean declaration establishes its exact encoded statement. Use [Results and verification](results.md) to connect the two.
+
+The [December 10 checkpoint](../archive/DEC10_FINAL_HANDOFF.md) gives the current obligations and verification scope. It includes the general priced-draw tests, the compulsory simultaneous-quit theorem and its first constructive cases.

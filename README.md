@@ -10,9 +10,11 @@ Does every finite stochastic game with publicly observed states and actions have
 
 | If you want to… | Read |
 | --- | --- |
+| Resume the campaign or choose a problem to work on | [Current handoff and next mathematical step](archive/DEC10_FINAL_HANDOFF.md) |
 | Check the quantifiers, model, or literature | [Target and sources](docs/target-and-sources.md) |
 | Find a proved result and see exactly what Lean checks | [Results and verification](docs/results.md) |
 | Pick up the latest existence and obstruction tests | [December 10 results and open step](docs/frontier.md#the-december-10-tests) |
+| See a family that requires simultaneous quitting and an explicit equilibrium | [Collision theorem and three-group calendar](archive/DEC10_FINAL_HANDOFF.md#what-was-established) |
 | Study singleton quitting incentives or learn why a deadline can fail | [Quitting opportunities and deadline selection](docs/frontier.md#quitting-opportunities-and-deadline-selection) |
 | Compare equilibria with and without an external public signal | [Finite public draws, their cost, and the remaining selection problem](docs/frontier.md#what-public-draws-can-change) |
 | Continue the original proof by timeout reduction | [Minimum-timeout route and failure witnesses](docs/timeout-route.md) |
