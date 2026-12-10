@@ -1,5 +1,7 @@
 # The minimum-timeout route
 
+A later proof studies persistent deadlines in finite Markov terminal games and derives a common law of terminal labels on a closed live class. It gives a separate sufficient condition for existence without settling the minimum-timeout reduction below. [December 10 test](../archive/positive-timeout-common-terminal-laws.md)
+
 ## What would close the route
 
 Collapse every state with a uniform Nash payoff to an absorber paying that vector. Any solution of a remaining live state lifts to the original game by restarting an original witness at the first collapsed state. The initial finite prefix costs $O(1/N)$ after fixing the tolerance, and the restarted witness bounds deviations conditional on every prefix. In the reduced game, test finite public trees using true absorbing rewards and paying the reduced game's independent-opponent uniform upper minmax $m(y)$ at live cutoffs. The test omits live flows. A limiting zero-regret tree summary with zero honest timeout would solve its root. Thus every remaining live state $s$ has a strictly positive minimum honest timeout $q_s$ over limiting zero-regret summaries. [Reduction and implementation](../archive/full-game-obstruction.md)

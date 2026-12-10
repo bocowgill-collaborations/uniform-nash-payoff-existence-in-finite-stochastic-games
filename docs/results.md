@@ -19,6 +19,8 @@ The spline result supplies a test for a proposed counterexample against the full
 
 ## Paper existence results and Lean components
 
+The December 10 paper proof extends the efficient-floor existence result to certain games with several fractional exit rewards. A second proof permits restricting the ordinary action menus whenever they preserve each player's best successor-floor claim against every retained rival product. Other work that day gives a necessary common-law condition for persistent deadline timeouts, including when some live floors are positive. The December 10 arguments are paper proofs. Their four-player example has an exact finite checker. [Scope, dependencies, and remaining step](frontier.md#the-december-10-tests)
+
 | Result | Mathematical scope and verification |
 | --- | --- |
 | **Shared efficient minmax vector in unit-prize games.** | In a deterministic game with one unit awarded each date, every state's original independent-opponent upper minmax vector may be zero, a coordinate unit, or one fixed probability vector of arbitrary support. The proof solves the tight states, then eliminates the remaining ones using an anchor selected by immediate own-unit exits. Its zero-original-floor underlying theorem also handles stochastic continuation and simplex live rewards when each pure cell either continues or gives a sure permanent unit. The paper proofs have independent checks. Lean verifies four scalar and weighted bounds on excursion repricing and survival mass. The nominal-hazard monitor, elimination and full equilibrium remain paper arguments. [Shared floor](../archive/one-shared-efficient-floor.md) · [Anchor proof](../archive/protected-anchor-zero-floors.md) · [Lean scope](../archive/excursion-hazard-repricing-lean-scope.md) |

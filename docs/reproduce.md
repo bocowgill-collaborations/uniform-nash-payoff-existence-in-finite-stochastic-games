@@ -40,6 +40,24 @@ python3 check_oriented_period_three.py
 
 The [Simon certificate](../archive/simon-root-replay.md) has its own Python witness and input. The registered snapshot is the source for the proof of its physical table, strategy and regret conclusions. The [four-player two-phase certificate](../archive/four-luce-two-phase-equilibrium.md) has a separate finite witness and driver. Before running exploratory scripts, read their input scope, dependencies and resource limits. Report the exact encoding and parameters when sharing any computed exclusion.
 
+## Replaying the four-player action table
+
+The December 10 [four-player table](../archive/essential-two-port-actions.md) has 16 pure action profiles and 80 proper nonempty product rectangles. The Python checker verifies that a strict unilateral improvement leaves every such rectangle and prints rival choices that cap each player's original floor at zero. The proof in the note separately verifies the fair-bit equilibrium and its uniform finite-horizon bound.
+
+```sh
+cd archive
+python3 -B two_port_menu_witness.py
+```
+
+The original [table-search encoding](../archive/two-port-menu-witness.smt2) and [first-stage Nash encoding](../archive/two-port-one-step-nash.smt2) can be regenerated without running a solver. From the same directory run
+
+```sh
+python3 -B two_port_menu_smt.py | cmp - two-port-menu-witness.smt2
+python3 -B two_port_menu_witness.py --smt | cmp - two-port-one-step-nash.smt2
+```
+
+For the optional solver replay, run `z3 -T:15 two-port-menu-witness.smt2` and then `z3 -T:15 two-port-one-step-nash.smt2`. The encodings set a 320 MB limit. Their internal timeouts are 12 and 10 seconds, respectively. The [earlier random search](../archive/two-port-menu-witness-search.py) sampled 30,000 tables without finding the witness.
+
 ## Integrity check for this handoff
 
 ```sh

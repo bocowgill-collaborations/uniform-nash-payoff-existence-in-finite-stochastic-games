@@ -22,5 +22,6 @@ The [frozen target](target-and-sources.md) fixes the definitions and quantifiers
 - [Proof attempts and intermediate claims through November 27](../archive/PICKUP.md) · [November 27 checkpoint](../archive/NOV27_HANDOFF.md)
 - [State-dependent prices, asymmetric floors and communicating regions through November 29](../archive/NOV29_HANDOFF.md)
 - [Detailed research progress](../archive/RESEARCH_PROGRESS.md) · [December 1 mathematical checkpoint](../archive/DEC1_FINAL_HANDOFF.md)
+- [December 10 work](frontier.md#the-december-10-tests) extends protected-anchor elimination, gives an explicit failure of action deletion, and constrains persistent timeouts using the conditional law of the terminal label.
 
 The underlying notes include proofs, independent reconstructions, candidate constructions, and examples that disprove a proposed implication. A paper proof has the scope stated in its source. A Lean declaration establishes its exact encoded statement. Use [Results and verification](results.md) to connect the two.
