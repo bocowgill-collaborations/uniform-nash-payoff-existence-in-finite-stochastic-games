@@ -1,0 +1,45 @@
+# Feedback clipping at a stationary product
+
+In a binary quitting game normalize each solo quitter's payoff to zero. Write $p_i$ for the stationary probability of quitting, $h_i$ for the probability of at least one rival quit, $Q_i(p_{-i})$ for the reward from quitting now, and $C_i(p_{-i})$ for the unconditional absorbing payoff contribution from rivals when $i$ waits. Let $A_{ij}$ be $i$'s receipt when $j$ quits alone, with zero diagonal. Multiple-quitter rewards can be arbitrary bounded vectors. This extends the [fixed discount-rate calculation](partner-all-discount-rates.md) and [one-period degree calculation](hybrid-potential-barrier.md).
+
+Allow the artificial all-wait reward to be $z_i=(1-d_i(p,g))g_i+d_i(p,g)f_i(p,g)$. Here $g$ is the proposed continuation value. Rates are strictly between zero and one and tend uniformly to zero along the approximating family. Rewards and rates are continuous for each family member. Rewards have a common finite bound. Both may depend on all hazards, all components of $g$, and any fixed smooth barrier or its derivatives. At a trial the feedback is evaluated at the proposed product and held fixed when comparing pure actions. An auxiliary solution is a one-stage Nash product for these comparisons whose claimed value equals its honest expectation.
+
+**Persistence.** If $A^{-1}$ has strictly positive entries and $\det A>0$, every sufficiently small perturbation of this kind has a solution near all-wait, and these solutions can be chosen with hazards tending to zero. An all-wait solution must have $g_i=f_i(0,g)\ge0$ for every player. If some artificial all-wait coordinate is always strictly negative, the selected branch has positive hazard. Physical accuracy of this branch requires a separate comparison.
+
+Use the continuous cube-projection fixed-point representation of the pure-action payoff comparisons and a map returning the honest vector payoff at $(p,g)$. Extend the argument of each by projection onto the probability cube and a sufficiently large value box. At any fixed point, each value is a weighted average of the corresponding artificial reward and the physical conditional absorbing payoff, or equals $f_i$ if the total hazard is zero. Take a box whose boundary strictly encloses all these possibilities. At zero discount, every root of nonzero total hazard $h$ satisfies the physical stationary Bellman recursion. For interior-to-upper-bound hazards $p_i<1$, the wait-minus-quit difference after substituting the honest $g$ equals $F_i(p)/h$, where
+$$
+                 F_i=C_i-h_i Q_i=(Ap)_i+O(\|p\|^2).
+$$
+Indeed the honest value is $[p_iQ_i+(1-p_i)C_i]/h$ and $h=p_i+(1-p_i)h_i$. A sequence of such roots tending to zero would give a nonzero complementarity solution $\theta\ge0,\ A\theta\ge0,\ \theta_i(A\theta)_i=0$ by normalization. But $A\theta\ne0$ and $A^{-1}>0$ imply $\theta>0$, a contradiction.
+
+Take a small fixed probability ball around zero, including negative inputs under the projection extension. Homotope the rates and rewards to a common small constant discount and fixed rewards by convex combinations. There is no boundary root during this homotopy for all small perturbations. Otherwise compactness gives a limiting physical zero-discount stationary root on the positive-radius boundary, just excluded, or a root on the value-box boundary, excluded by its reward bound. At the constant endpoint the value at every product is uniquely specified by the discounted recursion. The degree calculation in the [payoff potential note](hybrid-potential-barrier.md) eliminates the value coordinates, clears a positive comparison denominator and computes the resulting local degree as that of $x\mapsto Ax^+-x^-$, with $x^-=\max(-x,0)$. Equivalently one can first interpolate the honest value output to its unique fixed value at each product, then replace the trial value in the probability update by that value, preserving all zeros throughout. The homogeneous map is proper by absence of a nonzero zero. Its sole preimage of a strictly positive target $v$ is $A^{-1}v>0$, since $Ax^+=v+x^-$ implies $x^+>0$. This regular preimage has sign $\operatorname{sign}\det A=1$. The same joint degree persists under the feedback homotopy and supplies a perturbed root in the neighborhood. Every accumulation point of these roots has zero hazard by the punctured-neighborhood exclusion. A signed auxiliary all-wait payoff above some solo rewards need not be implementable in the physical game.
+
+When the fake baseline flows stay strictly below own solo values near zero, the argument is simpler. Seek an interior solution $g_i=Q_i(p_{-i})$, which requires
+$$
+ F_i(p)=d_i(p,Q(p))(1-h_i)(Q_i(p_{-i})-f_i(p,Q(p)))=b_i(p).
+$$
+The right side is positive and small; $DF(0)=A$. The local inverse $F^{-1}(b)=A^{-1}b+O(\|b\|^2)$ sends every sufficiently small nonzero nonnegative $b$ into the strictly positive orthant, uniformly even near its faces. Therefore $F^{-1}\circ b$ maps a small closed positive cube into itself and has a fully mixed fixed point. No derivative of the feedback is required.
+
+**Sharp physical cost.** Give the four players two partner pairs. A solo quitter earns zero, its partner four and everyone else minus one. Perpetual continuation pays each player minus one. Every stationary sequence with vanishing hazards has lower limiting worst-player long-horizon regret at least
+$$
+                           t_*=(\sqrt6-2)/4.
+$$
+The bound is attainable even by a stationary auxiliary branch with signed artificial rewards. Restricting instead to the original negative flows and positive player-specific discount rates yields the larger bound $1/7$.
+
+For positive total hazard let $\theta$ be a limiting vector of normalized hazard shares $p_i/\sum p_j$, and put $u=A\theta$. The honest terminal mean tends to $u$ because independence makes collisions negligible relative to total absorption. An immediate quit gains asymptotically $-u_i$. If $\theta_i<1$, waiting forever gains $\theta_i u_i/(1-\theta_i)$. When a fixed product has positive rival hazard, a deterministic planned quit date gives a convex combination of the immediate-quit and perpetual-wait payoffs by memorylessness. Arbitrary behavioral deviations are mixtures of planned dates. Geometric rival absorption makes expected horizon averages converge to these terminal comparisons uniformly over deviations as the horizon grows for that fixed product. The limit in the hazard parameter is taken afterwards. If $\theta_i=1$, an outsider has the honest payoff minus one in the limit and gains one by an immediate quit. At zero total hazard the honest live payoff is minus one and any immediate quit gains one.
+
+Write $x\ge1/2$ for the heavier pair's total share and $s\le x/2$ for its smaller share. If all limiting gains are at most $t<1/8$, the light pair's average honest reward $3(1-x)-1$ is at least $-t$. The heavy pair's larger shareholder similarly has $x-1+4s\ge-t$. Its smaller shareholder receives $5x-1-4s$, so
+$$
+ \tfrac12\le x\le(2+t)/3,\qquad
+ (1-x-t)/4\le s\le x/2,\qquad
+ t\ge\frac{s(5x-1-4s)}{1-s}.
+$$
+The last function is concave in $s$ since it is $4s-5(1-x)s/(1-s)$. At $s=x/2$ it is at least $1/6$. At the lower endpoint it equals
+$$
+            G_t(x)=\frac{(1-x-t)(6x-2+t)}{3+x+t}.
+$$
+This is concave in $x$, with second derivative $-2(80+20t)/(3+x+t)^3$. Thus $t$ must be at least one of its endpoint values. At $x=1/2$ this requires $t\ge(\sqrt5-2)/2$. At $x=(2+t)/3$ it requires $16t^2+16t-2\ge0$, giving $t\ge t_*$. Values $t\ge1/8$ already obey the claim.
+
+For equality take $t=t_*$, $x=(2+t)/3$, $s=(1-4t)/12$, and split the lighter pair equally. All shares are positive. The smaller member of the heavy pair receives $2+3t$ and all others receive $-t$. The latter players' immediate-quit gain and the former player's perpetual-wait gain equal $t$. Proportional hazards tending to zero attain these limiting regrets. Alternatively choose $f_i=-u_i$ constant with common small rate $d$. The implicit function theorem in the displayed indifference equations gives $p(d)=d A^{-1}u+O(d^2)=d\theta+O(d^2)>0$. At least one fake flow is strictly negative.
+
+An independent reader reconstructed the sharp bound, checked zero rival hazards and derived the signed-flow sharpness example. This was a paper calculation. For the [repaired four-player game](four-player-test.md) with the cyclic joining bonus in the order $1,3,2,4$, the earlier proof also excludes every physical positive-hazard Bellman stationary root. In the possible sole-stopper limit the outsider successor strictly prefers joining, so there is no spurious Bellman root of that kind. Hence every accumulation point of bounded feedback solutions in that particular game has zero hazard. Selecting a different auxiliary solution cannot recover an ordinary stationary equilibrium there. Simon's escape theorem nevertheless supplies a uniform payoff via nonstationary strategies. Thus the failed route shows precisely why the full target still needs physical history-dependent play.

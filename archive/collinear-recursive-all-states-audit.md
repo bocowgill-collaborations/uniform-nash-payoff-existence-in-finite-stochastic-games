@@ -1,0 +1,78 @@
+# Uniform Nash payoffs for recursive games with collinear terminal means
+
+Consider a finite stochastic game with public states and actions, independent behavioral strategies, zero live rewards, and permanent bounded rewards in absorbing states. Each live state has some finite positive-probability path to a genuine absorbing state under suitable joint actions. For each live state and pure tuple with positive absorption probability, form the conditional mean of its permanent prize on immediate absorption, including all possible absorbing successors. Suppose these vectors are coordinatewise nonnegative and lie on one affine line. Then there exists a uniform Nash payoff, simultaneously from all initial states against all unilateral behavioral deviations. Each selected live-state payoff belongs to the convex hull of the actual conditional means reachable from that state. Neither the number of players nor the live transition graph is restricted.
+
+In particular two nonnegative absorbing prize vectors suffice, regardless of the number of live states and actions. Truthful strategies and deviations may condition on the full observed history, including the identity of a terminal state. The individual realized prizes within an absorbing lottery may have negative coordinates when its conditional means are nonnegative.
+
+## Proper perturbations and a scalar equilibrium
+
+Write each conditional mean as $a+b z(s,A)$, with fixed vectors $a,b$ and bounded real $z(s,A)$. Use rescaling so that $|z|\le 1$. When all the means coincide take $b=0,z=0$. At zero hazard the chosen value of $z$ is immaterial. Give player $i$ sign $e_i=\operatorname{sign}(b_i)$ if $b_i\ne0$; otherwise assign either sign and optimize that fictitious scalar objective in the auxiliary game.
+
+At every state require player $i$'s mixed action to put at least $r_i c_{isa}$ on each action $a$, for fixed positive reference distributions $c_{is}$. Here $r_i=p$ if $e_i=+1$ and $r_i=q$ if $e_i=-1$, with $0<p,q<1$. At fixed parameters, every constrained behavioral profile absorbs with a uniform geometric tail. In fact there is a finite bound on the lengths of a collection of feasible paths to absorption, one from every state. Under the constraints each such path has probability at least a common $\rho(p,q)>0$ from its initial state, even after an arbitrary public history. This argument concerns all constrained profiles.
+
+For a stationary profile $x$ let $Q$ be its substochastic live-state matrix and $B$ the vector of unconditional scalar prizes on immediate absorption. Write $F=(I-Q)^{-1}=\sum_{k\ge0}Q^k$, and $v=FB$. Its entries are expected scalar terminal prizes, so $|v_s|\le1$. With $H_{isa}=B_s(a,x_{-i})+Q_s(a,x_{-i})v$, at each state let each player's residual free action maximize $e_iH_{isa}$. Such a stationary profile exists. Indeed these best-response subsets of the constrained mixed-action simplexes form a convex-valued upper hemicontinuous correspondence in $x$: the value vector depends continuously on the profile by uniform properness. Kakutani gives a fixed point. Iterating its one-step inequalities through any finite horizon and using uniform properness proves optimality against every constrained behavioral deviation in every state. A flat player's actual terminal mean is $a_i$ under every constrained profile, so using its fictitious objective respects actual constrained incentives.
+
+The stationary equilibrium conditions are polynomial equalities and inequalities in $x,v,p,q$ after auxiliary best action values are introduced. Choose a semialgebraic selection, for instance the lexicographically least feasible $(x,v)$ in the compact fiber. Its graph is semialgebraic by real quantifier elimination. These functions are continuously differentiable off a lower-dimensional semialgebraic set after finite stratification. [Coste, *An Introduction to Semialgebraic Geometry*](https://perso.univ-rennes1.fr/michel.coste/polyens/SAG.pdf)
+
+## The derivative pays for the entire occupation
+
+Let $K_{is}=\max_a e_iH_{isa}$ and $\ell_{isa}=K_{is}-e_iH_{isa}\ge0$. An action with excess probability above its compulsory lower bound has $\ell_{isa}=0$. Since $\sum_a x_{isa} H_{isa}=v_s$, the one-period physical Bellman allowance is the nonnegative quantity
+$$
+ D_{is}=\max_a\left[B_{si}^{\rm true}(a,x_{-i})+
+ Q_s(a,x_{-i})V_i-V_i(s)\right]
+ = |b_i|\,r_i\sum_a c_{isa}\ell_{isa},
+ \qquad V_i(s)=a_i+b_i v_s.
+$$
+For a true flat player $D_i=0$ exactly. The formula for $V_i$ uses properness. The intercept $a_i$ is multiplied by the sum of immediate absorption and survival probabilities in the local score, hence cancels for every own action.
+
+At an interior smooth parameter point differentiate $v=B+Qv$ and use separate multilinearity in all players' own rows. This gives
+$$
+ (I-Q)v_p(s)=\sum_{i,a}(\partial_p x_{isa})H_{isa}
+              =-\sum_{i:e_i=+1}\sum_a c_{isa}\ell_{isa}.
+$$
+Here the left side denotes the $s$-coordinate of $(I-Q)\partial_p v$. To check the cancellation, decompose $x_i=r_i c_i+(1-r_i)y_i$. A nonzero component of $\partial_p y_i$ can occur only where $y_i>0$, because the differentiable nonnegative function $y_{isa}$ has gradient zero wherever it vanishes. The positive components of $y_i$ are supported on tied scalar scores, and its derivative sums to zero. Only $\partial_p r_i(c_i-y_i)$ remains. The opposite sign gives
+$$
+ (I-Q)\partial_qv(s)=+\sum_{i:e_i=-1}\sum_a c_{isa}\ell_{isa}.
+$$
+These identities include the fictitious signs of flat players. Since $F$ is nonnegative they imply, with $C=\max_i|b_i|$,
+$$
+  \sum_i (F D_i)(s)\ \le\
+      C\{p|\partial_p v_s|+q|\partial_q v_s|\}.                 \tag{1}
+$$
+The left side is the total expected cumulative allowance of all players before absorption from state $s$ under the honest stationary profile.
+
+For completeness boundedness alone does not control oscillations of a general multivariate selection. Here for almost every fixed $q$ the horizontal slice has a uniformly bounded number of intervals where each $v_s$ is continuously differentiable and monotone. This follows by cylindrical semialgebraic decomposition of the smooth locus and derivative sign sets with $q$ first. Vertical slices have the analogous uniform bound, using $p$ first. Thus $\int|\partial_pv_s|\,dp$ along a horizontal slice and the corresponding vertical integral are bounded by one constant independent of the slice. Jumps add no smooth derivative mass and the exceptional lower-dimensional loci have zero two-dimensional measure. On the box $[e^{-2t},e^{-t}]^2$, integrate the sum over $s$ of the right braces of (1) against $dp\,dq/(pq)$. Fubini bounds the integral by $O(t)$, and the box has logarithmic area $t^2$. There are regular parameter pairs tending to zero where $\max_s\sum_i(FD_i)(s)\to0$. This need not hold on the diagonal $p=q$.
+
+## The statewise physical floors
+
+Let $m_i(s)$ be the true uniform upper minmax with independently randomizing opponents. For given $\delta>0$ the minmax theorem gives a finite $H$, uniform over opponents and the finitely many players and states, such that against any rival profile some own reply has expected $H$-stage average at least $m_i(s)-\delta$. Through date $H$ the expected *unweighted* terminal receipt on absorption, with zero on survival, dominates this average (up to $O(M/H)$ under either payment convention). Indeed within each history and creating action tuple the conditional mean is nonnegative, and the average multiplies that mean by a factor in $[0,1]$. This is a statement about expectations. [Neyman, minmax definition (3) and Corollary 1](https://ratio.huji.ac.il/files/dp295.pdf)
+
+Apply this against the selected stationary rivals and implement the chosen reply through $H$ by compulsory own mixing. Couple with the original reply until the first forced redraw; the probability of any redraw through $H$ is at most $H r_i$. Normalize $|R_i|\le M$. The change in truncated expected receipt is at most $2MHr_i$. After $H$ any constrained completion of the reply adds a nonnegative expected terminal contribution on survival, by the same conditional-mean hypothesis. The constrained best-response property, or indifference for a true flat player, gives
+$$
+ V_i(s)\ \ge\ m_i(s)-\delta-2MHr_i-O(M/H).
+$$
+Increasing $H$ before $p,q$ shrink gives $\max_{s,i}(m_i(s)-V_i(s))_+\to0$.
+
+## Public cutoff and uniform Nash
+
+Choose a pair along the sequence in (1), and $\kappa>0$ tending to zero such that both the maximum honest expected cumulative allowance and every statewise floor deficit are at most $\kappa$. Prescribe the selected $x$ in the physical game. Until absorption add $D(s)=\sum_iD_{is}$ on visits to each live state. Stop before playing at any state that would take the sum above $\sqrt\kappa$. Also stop if still live after a fixed $H_*$ trials, chosen so that the honest live probability there is at most $\kappa$ uniformly over starting states. Correct any such stop by starting the ordinary physical uniform minmax punishment of its publicly attributed player. Under honest play the probability of stopping live is at most $\delta_*=\sqrt\kappa+\kappa$ by (1), Markov's inequality, and properness.
+
+The event that play absorbs before either stop is decided by a fixed finite history and is closed. Apply the deterministic public identification theorem at each root. Include nature as a dummy extra participant acting alone immediately after the joint decision; its draw is the specified public successor. Under a unilateral deviation, the joint probability of a live stop and blaming someone other than the deviator is at most $2\sqrt{n\delta_*}$, with an arbitrarily small increase if a strict honest bound is used. The finite stopping prefix includes all the information needed for the label. For a minimal incompatible prefix occurring sooner, retain its label until the stop. Reassign any nature label to a fixed real player. [Alon, Gunby, He, Shmaya and Solan, Theorem 2.6 and §4](https://web.math.princeton.edu/~nalon/PDFS/blamej.pdf)
+
+Against a unilateral deviation, give the stopped state its physical terminal prize if absorbed and $V_i(s)$ if stopped live. Its expected receipt is at most $V_i(s_0)+\sqrt\kappa$. Indeed the conditional expected increment of the physical state price before stopping is at most $D_{is}$ even for an adapted deviation, by the local Bellman inequality. Their sum is bounded pathwise by construction, and the stopping time is bounded. Under honest play the price is a martingale and gives equality. On a correct live stop the opponents can hold the remaining average to $m_i(s)+\eta\le V_i(s)+\kappa+\eta$ for all residual horizons above a common $H_\eta$. Charge at most $2M$ normalized on a wrong-label stop. For a physical horizon $N\ge H_*+H_\eta+1$, the pre-stop stages and the transfer-date convention contribute at most $2M(H_*+1)/N$ to comparison with the endpoint bounds. Consequently
+$$
+ \gamma_i^N(s_0,\tau_i,\widehat x_{-i})
+ \le V_i(s_0)+\sqrt\kappa+\kappa+\eta
+             +4M\sqrt{n\delta_*}+2M(H_*+1)/N.
+$$
+Under honest play the difference from $V_i(s_0)$ is bounded in absolute value by $2M\delta_*+2M(H_*+1)/N$. Thus the controller covers every behavioral deviation at each $N$ with one profile fixed independently of $N$. Choose a subsequence on which all $V_i(s)$ converge simultaneously, then for each desired accuracy choose one pair, one controller, and finally one threshold for all larger horizons. At absorbing roots repeat the genuine prize. Stationary proper values lie in the hull of the physically reachable conditional means, so the limiting payoff has the asserted membership. This is ordinary uniform Nash and uses no external public randomization.
+
+## Boundary of the argument
+
+There is also a sufficient condition for arbitrary signed, action-dependent live payoffs. For each player suppose every physical live payoff is at most a constant $c_i$ and every positive-hazard cell mean is at least $c_i$. Subtract $c_i$ from all of that player's stage rewards, including absorbing rewards. The shifted live flows are nonpositive and shifted terminal means are nonnegative. The finite-horizon minmax comparison above remains valid because the discarded live terms are nonpositive. Proper profiles give the translated terminal value to every player and (1) is unchanged. The final bounded cutoff charges the initial $H_*$ live stages by their bounded magnitude before sending $N$ to infinity. Thus the same theorem covers these live flows and signed prizes. It even suffices that shifted cumulative live rewards through absorption or a deterministic cutoff have expected sum bounded above by a uniform constant for every profile and initial state. The finite-horizon floor comparison then costs that constant divided by $H$. For example a bounded potential $u_i$, zero at absorbing states, with $g_i(s,A)-c_i+P_{s,A}u_i-u_i(s)\le0$ on all live rows gives this bound by telescoping.
+
+In regions with different reachable terminal prizes there is a second test. Let $l_i(t)$ be the smallest conditional terminal mean of player $i$ at any positive-hazard cell reachable from live state $t$, including $t$ itself. For every current live state and tuple require its current reward to be at most the conditional mean on immediate absorption whenever possible and at most $l_i(t)$ for every possible surviving successor $t$. Then each earlier live reward along a path to absorption is at most the conditional mean of the actual final cell. On survival through a finite horizon all those rewards are at most the floor $l_i$ at the final live state. Conditional on the absorbing cell or on the surviving history, this bounds the original finite average by the expectation of the truncation paying the true receipt on absorption and $l_i$ on survival. Every proper completion earns at least that surviving lower bound. The same fixed-$H$ tremble coupling now proves floor domination even for signed terminal means. This condition needs only collinearity of the terminal means, together with the original finite cooperative accessibility. Both live-flow extensions concern the same bounded-cutoff construction.
+
+The derivative and cutoff proofs allow signed conditional terminal means whenever the selected values dominate the true floors up to a vanishing error. For example set $d_i=\max(0,-\min r_i)$, minimizing over physical positive-hazard cell means. Shift every absorbing payment by $d_i$, retaining zero live flows. Let $m_i^+(s)$ be the uniform upper minmax in that shifted game. If $m_i^+(s)-d_i=m_i(s)$ everywhere, the same proof applies: all constrained profiles absorb surely, so the values shift by $d_i$, and the signed candidate now covers the true floor. More generally a uniform finite-step lower certificate against each possible rival profile suffices if it values the surviving event at a genuine lower bound for the constrained continuation. An estimate which simply deletes signed survival contributions requires additional justification. For instance a player able to wait forever or absorb at $-1$ has true floor zero and constrained proper value $-1$ for every positive tremble.
+
+The affine-line condition is used at the derivative cancellation: when a rival's tied actions yield different values in a direction of interest to another player, its changing free action can contribute with either sign. This proof supplies no matching estimate in two independent utility directions. Unreachable live classes can be made permanent zero, but that extra vector must preserve the line condition on predecessor exit means for the same argument. No Lean or solver verification was performed for this proof. No priority conclusion is claimed.

@@ -1,0 +1,48 @@
+# Two genuine terminal prizes and a binding pair at every state are already universal
+
+**Theorem.** The full assertion of FC #7957 is equivalent to its restriction to finite public stochastic games with the following properties simultaneously.
+
+* There are just two permanent absorbing states, with scalar labels $-1,+1$. All players have nonconstant terminal utility. Exactly one player receives minus the label and everyone else receives the label.
+* At every live state there are fixed opposite guardians with physical upper minmax zero. Every other player has physical upper minmax strictly below its worst terminal prize. In particular the physically individually rational interval on the terminal line is the singleton $\{0\}$ at every live state.
+* At every live state either guardian can unilaterally force genuine absorption on the current move. All live states are otherwise allowed unrestricted simultaneous moves and state dynamics. The simulation preserves deterministic transitions if the original game has them.
+
+The equivalence is pointwise for the game construction below and works in the exact horizon-uniform behavioral strategy class. The number of live states equals the number of states of the input. Hence this result does not preclude a theorem for a bounded number of live states. It isolates a limitation on attempting to settle the general problem by collapsing physical continuation utilities to their common terminal price.
+
+### Construction and individual guarantees
+
+Apply a fixed positive affine normalization to each original player's stage rewards so that all lie in $[-3,-2]$, taking any positive slope and suitable translation for a constant reward. Every original state becomes a live state. Add two players $H,J$ with actions Wait and Quit at every live state and with zero live-stage payoffs. The original players retain exactly their original actions and normalized stage payoffs, independent of the guardians, including the date when a guardian quits. If both guardians wait, use the original transition kernel. Otherwise move to a genuine absorber. Assign label $-1$ on an $H$-only quit and $+1$ on a $J$-only quit. Choose label $+1$ for a simultaneous quit. From the following date onward every original player and $H$ receive the label, and $J$ receives its negative. Absorbing states may have singleton menus.
+
+Either guardian waiting always secures zero against arbitrary opponents: it receives zero until the other guardian quits, whereupon it gets $+1$ in its own units. A rival who never quits caps its payoff by zero, since if it alone quits it gets $-1$. Thus both physical upper minmaxs are zero at all live states, at every evaluation horizon. For an old player the two rival guardians can always wait, bounding its payoff by $-2$ even if its other opponents use arbitrary strategies. Both true prizes are reachable in one stage from every live state. Their equal-weight convex combination gives label zero.
+
+### A bound for all behavioral profiles and all finite horizons
+
+At a fixed old initial state and horizon $N$, let $\tau$ be the first stage at which one or both guardians quit and write
+$$
+  Q_N=\mathbb E[(N-\tau)_+/N].
+$$
+Use zero contribution on never quitting. Against arbitrary fixed behavioral opponents, consider the best-response total-payoff recursion for guardian $i$. At a still-live date $t$, compare playing Quit with waiting and then waiting forever. If the other guardian waits at $t$, Quit gives $-1$ per future date; waiting gives future payoff at least zero under every subsequent opponent behavior. If the other quits at $t$, waiting gives $+1$ per future date and quitting gives the guardian's simultaneous-quit utility $d_i$, with $d_H=+1,d_J=-1$. Both current live stage payoffs are zero. Thus the optimal own score exceeds the score from a prescribed Quit by at least
+$$
+ (N-t)\bigl[\Pr(\text{rival waits}\mid h)+(1-d_i)
+                            \Pr(\text{rival quits}\mid h)\bigr].
+$$
+Current independent randomizations make this opponent distribution the same conditional on the guardian's own proposed Quit. At any supported Wait the best-response score also exceeds its action score weakly. Telescoping the best-response values along the honest law expresses root total regret as the expected sum of the local score losses. Adding these lower bounds for the two guardians counts each solo first quit with weight $N-t$, and each simultaneous first quit with weight $2(N-t)$, since $d_H+d_J=0$. Therefore at every horizon,
+$$
+ Q_N\le \mathrm{regret}_{H,N}+\mathrm{regret}_{J,N}.
+$$
+In any fixed $\eta$-uniform Nash witness, $Q_N\le2\eta$ at every sufficiently large $N$. Taking $N$ to infinity by bounded convergence even gives honest probability at most $2\eta$ of ever entering an absorber. The finite-horizon bound suffices for extraction.
+
+### Both implications
+
+An original uniform profile extends by prescribing both guardians to wait at every history of every old state, independent of all earlier actions. The old players reproduce their original outcomes and incentives; a guardian cannot gain by quitting against an always-waiting rival. At an initial absorber the fixed rewards need no strategic prescription. This gives the forward implication with the original thresholds after normalization.
+
+Conversely, take a uniform payoff $\widehat v$ of the extension and one accuracy-$\eta$ witness. Restrict each old player's behavior to the **unique** lift of every original public history obtained by adjoining both guards' Wait actions at every previous stage. The restriction is defined at all physical old histories, including zero-probability ones. Couple this restricted play to honest play of the extension through first quit, using the same old current actions and transitions when both guards wait. On the quit date old stage rewards still agree. From the next date onward every old stage reward is in $[-3,-2]$ and every new terminal reward is in $[-1,1]$. Therefore its honest payoff differs from the honest extension payoff by at most $4Q_N\le8\eta$ for every sufficiently large $N$, uniformly in the old initial state.
+
+Any unilateral behavioral deviation by an old player in the restricted original game lifts by prescribing that same behavior at every all-Wait history. Couple the old and new plays until the first guard quit as before. The lifted deviation from that time onward receives an extension payoff at least as large as its original payoff, whatever policy-dependent quitting the deviation induces and whatever continuation strategies it would face originally. This comparison uses $\min(-1,1)>-2$ and needs no small exit probability under the deviator. The extension's Nash condition now bounds original regret by $\eta+8\eta=9\eta$; its payoff error relative to the restriction of $\widehat v$ is also at most $9\eta$. Choose $\eta$ before the horizon to meet the requested error, invert the positive affine payoff normalizations, and use the same threshold for all states and all unilateral deviations. The original game thus has a uniform Nash payoff.
+
+On these games every constant scalar $c\in[-1,1]$ is a harmonic fixed point of the [finite terminal-price operator](scalar-boundary-timeout.md), regardless of the old state dynamics. For any such fallback, one-stage signed optimality caps $H$'s outcome at $c$ if $J$ waits and caps $J$'s at $-c$ if $H$ waits, while each guardian itself can Wait to guarantee at least its own signed $c$. More directly $H$'s Wait gives either $c$ or $+1$, and $J$'s Wait gives either $-c$ or $+1$, at every original tuple. Thus every stage Nash product yields exactly $c$. For $-1<c<1$ each guardian's Quit is strictly worse than Wait against a waiting rival, and $J$'s Quit is also strictly worse when $H$ quits. Hence every such stage product has both guardians waiting. Backward induction with any common interior constant therefore gives certain honest timeout at every finite depth. In particular the original floors select $\{0\}$ while the exterior fixed-point arcs have slope one. Any general use of those arcs must resolve the original live dynamics.
+
+**Zero total stage reward.** An optional variant adds a single passive player $K$. With $n$ old players, keep all old utilities and $H$'s utilities as above, scale $J$'s absorbing utility to $-(n+2)z$, and pay $K$ the negative sum of the old utilities on each live date and $z$ at each true terminal. Thus the raw utilities always sum to zero and $J$ is still the sole negative-slope player. Positive rescaling of $J$'s payoffs restores the preceding comparisons; an original $\eta$ bound on its raw regret implies a bound of $\eta/(n+2)$ in label units. The passive player's uniform minmax is $-1$: no stage pays it less, and its opponents can force that label on the first move. Its floor is covered at the pinned price. Its honest payoff on the old profile converges to minus the sum of the old players' honest payoffs, and it has no deviation. The extra passive participant is the only nonguard for which the stronger strict inequality below the worst terminal is lost.
+
+The [cooperative-access reduction](communicating-reduction.md) can be applied before adjoining the two guardians. In that case every live state can reach any specified live state cooperatively in at most two transitions, using the two guardians' Wait actions. These added communication options do not imply irreducibility at every zero-exit product.
+
+An independent reader reconstructed the Bellman score estimate, coupling, all-start quantifiers, and pinned scalar game. The source reduction and the allocator example required no computation.

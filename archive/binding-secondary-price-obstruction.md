@@ -1,0 +1,26 @@
+# A binding player's primary tests can force an unowned exit
+
+This example concerns the secondary-price step in [the conditional incidence argument](affine-feasible-marks.md). It has an exact equilibrium in the original game. It tests a proposed inference at a prescribed family of rival products, independently of how rivals might instead be selected.
+
+There are two guardians with opposite primary payoffs, and three players called donors with independent wait or attempt actions. Guardian 1's choices are $0,A_1,A_2,A_3,A_4$. Guardian 2 chooses a signed column $(\sigma,j)$, with $\sigma=\pm1$ and $1\le j\le4$. Every live-stage payoff is zero. At any $A_i$ absorption is certain. The two guardians receive $(\sigma{\bf1}_{i=j},-\sigma{\bf1}_{i=j})$ and the three donors receive $R=(1,1,-1)$, regardless of their own attempts. At row $0$ play stays live precisely when every donor waits. Otherwise it absorbs and the guardians receive $(-\sigma,\sigma)$. When donor $k$ alone attempts at row $0$, the three donor receipts are respectively
+$$
+ E_1=(0,-1,6),\qquad E_2=(-1,0,6),\qquad E_3=(-1,-1,0).
+$$
+When at least two attempt at row $0$ the donor receipts are all $-1$. All terminal labels and prizes belong to a finite fixed table.
+
+Both guardians have true independent upper minmax zero. A sign distribution balanced within every column pair caps guardian 1 at zero and secures zero for guardian 2. Given any rivals' product at a public history let $u$ be the independent donors' probability of at least one attempt. Guardian 1 may choose $p_j=u p_0$ for $j=1,\dots,4$, where $p_0=1/(1+4u)$. At every pure column this gives zero unconditional signed absorbing contribution, and hence gives zero at every finite horizon if repeated with the current $u$ at each live history. This suffices for the lower half of the *upper* minmax. Conversely opponents can cap guardian 2 by always using row $0$ and making the donors wait. Each donor's floor is exactly $-1$. The uniform lower bound follows from every physical flow and reward. The opponents cap donor 1 by fixing row 0 and donor 2's sole attempt, regardless of whether donor 1 joins; cap donor 2 by interchanging 1 and 2. For donor 3 any fixed $A_i$ suffices.
+
+All positive-hazard rows have primary coordinates summing to zero. Thus the feasible hull $P$ lies in the affine plane where both primary coordinates vanish. In that plane it contains the four donor vectors $R,E_1,E_2,E_3$, by averaging opposite primary signs before taking conditional terminal means. They are affinely independent in the donor coordinates: their differences from $E_3$ are $(2,2,-1),(1,0,6),(0,1,6)$, whose determinant has absolute value 25. No donor floor binds throughout. This is precisely the case of three different nonflat interests on the feasible affine space. The two flat primary coordinates vary off it.
+
+Now fix donor attempts at probability $t\downarrow0$ each, and $u=1-(1-t)^3$. At guardian 1's distribution $(p_0,p_1,\ldots,p_4)$, its primary score under a pure signed-column override is exactly
+$$
+ \sigma(p_j-u p_0).
+$$
+The physical hazard is $h=1-p_0+u p_0$. If the primary security tests protect every column up to $o(h)$, the two signs give $p_j=u p_0+o(h)$ for every $j$. Summation gives $h=5u p_0+o(h)$, so $p_0\to1$, $h/t\to15$, and each $p_j/h\to1/5$. These constraints are attained with equalities by the displayed minimax response. Take opposite signs equiprobable in each used column pair. The conditional mean of each guardian-owned $A_j$ primitive then has both primary coordinates zero and donor vector $R$, independently of the probabilities of those pairs. Each singleton donor attempt is also retained and has donor vector $E_k$, with limiting share $1/15$. Conditional mass on simultaneous attempts vanishes. The mean donor vector is
+$$
+ \tfrac45 R+\tfrac1{15}(E_1+E_2+E_3)=(2/3,2/3,0).
+$$
+
+Keeping the true donor incidence ties at these supports forces all three secondary team prices to equal zero: the $k$-th coordinate of $E_k$ is zero. Every convex combination of the guardian-owned marks still pays $R=(1,1,-1)$, which has no zero coordinate. No reassignment of those marks, even following an arbitrary pooling among them, can make them equal on their new owner's coordinate to its price. Further, assigning guardian 1 an optimization over its primary security responses cannot avoid these marks at this donor product: each still has limiting share $1/5$ under $o(h)$ primary tolerance. This is an obstruction to obtaining secondary ownership directly from the conditional incidence bounds. It does not establish that the prescribed donor products are equilibria of the auxiliary robust selector. It leaves open selection of different rival products, looser primary tests, calendars that use only some of the marks, and constructions using additional physical continuation incentives.
+
+Indeed the physical game has an exact equilibrium: use row $0$, let guardian 2 draw balanced signs, and have all donors wait. Absorption by a sole donor pays that donor zero, absorption initiated by guardian 1 has conditional primary mean zero, and changing guardian 2's action alone cannot absorb. Thus all honest and all unilateral expected payoffs are zero at every horizon from the live state, with the obvious fixed utilities at absorbing starts. No computation or Lean job was used.

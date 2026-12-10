@@ -1,0 +1,55 @@
+# Selecting an affordable quitter at a low-hazard stage
+
+Let $I$ and the set of live states be finite. At each state $s$ every player simultaneously chooses quit or wait. A nonempty quitting set $T$ terminates play with subsequent expected absorbing payoff vector $r(s,T)$. On unanimous waiting the stage payoff is $c(s)$ and the next state is a fixed $f(s)$. The own solo prize $r_i(s,\{i\})=s_i$ is constant in the live state. Subtract $s_i$ from all rewards to player $i$, so its solo quit pays zero. Any bounded change on the single terminating date has a uniform $O(1/N)$ effect. Random draws among absorbing labels at a quit are allowed. Write $m_i(s)$ for the original independent-opponent uniform upper minmax and $M$ for a common absolute bound on all normalized prizes and live flows, enlarged if needed to bound the physical terminal-date rewards. No restriction on nonparticipants' absorbing rewards is imposed by the product condition below.
+
+At state $s$, let $G_s(w)$ be the ordinary one-shot game paying $w$ on unanimous waiting and $r(s,T)$ on every nonempty quitting set. Suppose that for all $w\in[-M,M]^I$ with $\min_i w_i\le0$ this game has an independent Nash product whose expected payoff vector $V$ satisfies $\min_i V_i\le0$. It suffices to impose this selection condition on the bad basins defined below. Then the finite stochastic quitting game has a full uniform Nash payoff from every initial state.
+
+**A sufficient finite payoff condition.** At each such state take any fixed strictly positive weights $\beta_i(s)$ with
+$$
+   \sum_{i\in T}\beta_i(s)r_i(s,T)\le0
+   \qquad(\varnothing\ne T\subseteq I).
+$$
+In original units use $r_i(s,T)-s_i$ in place of $r_i(s,T)$. For any product $x$ of quitting probabilities $p_i$, write $Q_i$ for the payoff of quitting against the actual rival marginals. Then
+$$
+  \sum_i\beta_i(s)\,p_i Q_i
+   =\mathbb E_x\left[\sum_{i\in T}\beta_i(s)r_i(s,T)\right]\le0 .
+$$
+If some players quit with positive probability, at least one such player has $Q_i\le0$. At an unconstrained Nash equilibrium that player's expected payoff equals $Q_i$. At the all-wait profile the expected vector is $w$. This proves the selection condition. The check may even use a different nonnegative, nonzero vector $\beta^S(s)$ for each nonempty active support $S$, requiring its inequalities on all nonempty $T\subseteq S$. Since every $i\in S$ has $p_i>0$, the same proof gives a positively weighted actor in $S$ with $Q_i\le0$. All products and weights here are fixed separately at the relevant state.
+
+**Relation to earlier results.** Solan and Vieille's Theorem 1.2 gives a cyclic subgame-perfect approximate equilibrium under the restrictions A.1 and A.2. The remark immediately following credits János Flesch with the extension to $r_i(T)\le r_i(\{i\})$ for every participant, dropping the solo/perpetual flow restriction. Proposition 2.2 uses an unconstrained one-stage product returning to the region where a coordinate is at most its solo level and gives a sufficient hypothesis involving an active low-earning player. Under A.1 our weighted test implies that selection. Their article's §2.6 treats the uniform interpretation. The present finite-cutoff argument allows arbitrary perpetual flows, allows compensation between participants in the weighted test, and directly uses one threshold for all sufficiently long Cesàro horizons. No priority claim for the weighted selection condition is made. [Solan and Vieille, Theorem 1.2, Proposition 2.2 and §2.6](https://www.math.tau.ac.il/~eilons/quitting19.pdf) · [Journal version](https://doi.org/10.1287/moor.26.2.265.10549)
+
+For example, with four or more players give the participants of $\{1,2\}$ normalized rewards $1,-1$; set every other coalition's participant rewards to zero. The full weighted condition holds with all weights one. A condition requiring the weighted sum after deleting any designated actor fails on deleting player 2. The nonparticipants' rewards can be chosen independently and the perpetual payoff may lie above the solo price for some players and below it for others.
+
+## Physical initialization for deterministic basins
+
+The orbit of any state under $f$ reaches a directed cycle. If its normalized cycle-average live reward is nonnegative for all players, perpetual unanimous waiting is already a uniform Nash equilibrium from every state of the basin. Indeed, against waiters a unilateral deviation can only select the time of a solo quit paying zero thereafter. Every segment of the deterministic live trajectory has sum bounded below by a uniform negative constant in each coordinate by nonnegativity of the cycle mean, finiteness of its period, and bounded transients. The normalized possible gain is $O(1/N)$. The honest average converges to the cycle mean, uniformly over this finite basin.
+
+In each remaining basin choose one player $k$ with strictly negative normalized cycle mean. Opponents who perpetually wait cap that player's uniform minmax at zero everywhere in the basin: its payoff before a possible solo quit is a prefix of the deterministic live trajectory, all such sums are bounded above because the cycle has negative mean, and a solo quit pays zero thereafter. Thus $m_k(s)\le0$ throughout that basin. In particular the true vector payable on a timeout has a nonpositive coordinate without any condition relating all players' solo and perpetual rewards. All stages before a quit stay in the same basin.
+
+## Backward selection and a uniform bound on terminal regret
+
+Fix $0<t<1/2$ and a finite deadline $H$. On a live timeout pay the true physical $m(s_H)$ at the state reached after the last transition. At each previous state $s$ use the expected honest continuation vector $w$ of the already constructed tree from $f(s)$ with the appropriate number of dates remaining. All these continuation vectors stay in the payoff box. The deterministic successor implies $\min_i w_i\le0$ from the induction hypothesis at that successor.
+
+Take an unconstrained equilibrium $x$ of $G_s(w)$ satisfying the selection condition, and let $h$ be its total quitting probability. If $h\ge t$, prescribe it. Its pre-stage vector has a nonpositive coordinate, and all pure one-step deviations against honest future continuation have gain at most zero.
+
+If $h<t$, each player waits with positive probability in $x$. Its waiting value $W_i$ is therefore at least its immediate-quit value $Q_i$. Any rival-quit hazard is at most $h$, so $|W_i-w_i|\le2Mt$ and $Q_i\ge-Mt$, using the zero solo reward on no rival quit. Hence
+$$
+                         w_i\ge-3Mt\quad(i\in I).
+$$
+Discard this equilibrium at the current date, choose any $k$ with $w_k\le0$, and prescribe only $k$ to quit with probability $t$. Its resulting before-stage value is $V'_k=(1-t)w_k\le0$, preserving the induction condition. For the designated player, choosing wait pays $w_k\le V'_k$, and a pure quit can gain at most $3Mt$. For any other player, waiting is prescribed, and its expected gain from a pure quit over waiting is
+$$
+ t\,r_i(s,\{i,k\})-\big[(1-t)w_i+t\,r_i(s,\{k\})\big]\le5Mt .
+$$
+Thus **all positive one-step deviation gain on a replacement date is charged to the deviator's own quit**. This step does not require that the designated player remains an unrestricted best responder.
+
+Telescoping the differences between the deviator's realized terminal payoff and the honest continuation account gives the expected sum of these conditional one-step gains over live dates. On unchanged dates they are nonpositive. On replacement dates they are at most $5Mt$ times the conditional probability of the deviator quitting. Since that player's actual first quit terminates play, the sum of the unconditional probabilities of such events through any deadline is at most one. Thus terminal regret is at most $5Mt$ for arbitrary behavioral deviations and arbitrary $H$. At every honest stage the total hazard is at least $t$. Honest timeout probability is at most $S_0=(1-t)^H$. These estimates use the true terminal minmax at timeouts, and do not require timeout to be unlikely under a deviation.
+
+## Player identification at the deterministic timeout
+
+For each start the all-wait history is deterministic. Let $a_i$ be player $i$'s probability of waiting along its complete all-wait spine, the product of its successive prescribed waiting probabilities. The true honest survival to the deadline is $S=\prod_i a_i\le S_0$. Player $i$ can force timeout with probability at most $T_i=\prod_{j\ne i}a_j$ against these rivals. Choose a public index $i^*$ maximizing $T_i$ for this initial state. For $j\ne i^*$, $T_j^2\le T_jT_{i^*}\le S$, also when some $a_i=0$. From a timeout impose the physical uniform upper-minmax punishment of $i^*$ at the actual state $f^H(s)$. Under a deviation by $i^*$ its remaining expected payoff on a long remainder is at most $m_{i^*}(f^H(s))+\delta$. Under any other unilateral deviation the chance of timeout is at most $\sqrt S$, so changing the continuation from its terminal benchmark costs at most $2M\sqrt S$ in normalized expected payoff. One player's case has no competing index. [Physical finite-game uniform minmax and punishments](https://ratio.huji.ac.il/files/dp295.pdf)
+
+The actually played finite prefix contributes $O(MH/N)$ to the difference between a sufficiently long physical average and its terminal comparison. Honest continuation at a timeout likewise costs at most $2MS$; after absorption, expected averages equal the corresponding absorbing prizes up to the bounded initial segment. Take $t\downarrow0$ and $H$ with $tH\to\infty$, for example $H=\lceil t^{-2}\rceil$, and then choose one subsequence along which the honestly computed terminal vectors converge at all finitely many starting states. Use those limits as the fixed target, with the cycle means in the good basins and the stipulated rewards in absorbing states. For each desired accuracy select a sufficiently late member, a sufficiently accurate punishment, and one common sufficiently large physical horizon $N_\varepsilon$. The resulting profile works against all unilateral behavioral deviations at every $N\ge N_\varepsilon$.
+
+**Boundary of the deterministic-successor argument.** With stochastic movement on unanimous waiting, a continuation vector is the mean $\sum_zP(z\mid s,\mathrm{wait})w(z)$. Even though both $(-1,3)$ and $(3,-1)$ have a negative coordinate, their mean $(1,1)$ has none. The chosen low player may change across successors, and the single-stage solo replacement cannot then use the invariant proved here. One would need a suitable convex invariant, a common low coordinate on all possible successors, or another restriction establishing that the averaged vector still has a low coordinate. A deterministic successor is also the reason the elementary single-timeout blame formula suffices.
+
+An independent reader checked the low-hazard bound, the conditioning on actual quit events, and the single-timeout transfer. This is a paper proof; no Lean or numerical experiment was run for this result.

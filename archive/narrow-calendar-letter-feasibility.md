@@ -1,0 +1,63 @@
+# Selecting physical letters for a prescribed calendar of quit attempts
+
+Consider a positive recursive game with one live state. Player $A$ has finitely many continuing letters. Every other player has one wait action. Any tuple containing a quit absorbs with certainty, and all quit labels remain available. Payoffs are bounded conditional terminal means, and perpetual play pays zero. This note treats the deterministically absorbing interface after localization. No public randomizer is available.
+
+Fix a calendar specifying each player's probabilities of continuing and of each quit label at every date. At a surviving date, opponents use fresh independent draws. When $A$ continues, draw its actual letter independently from a date-specific distribution $z_t$ on an allowed set $D_t$. An allowed letter continues with the calendar even if its selected probability is zero. The allowed sets are fixed before choosing the mixtures. The calendar, including future draws, ignores previous allowed letters. If an unallowed letter survives, opponents can switch to a continuation chosen specifically against $A$. This event has zero probability under honest play or a unilateral deviation by another player. One can take $D_t$ empty if $A$ was required to quit at that date.
+
+## The controller's least possible best-response value
+
+Write $s_t$ for the probability all rivals wait at date $t$. For a continuing letter $d$, let $a_t(d)$ be $A$'s expected immediate terminal payoff times the indicator of a rival quit, averaging against the product distribution of their scheduled simultaneous actions. Let $Q_t$ be the largest expected payoff among $A$'s true quit labels, omitted when there are none. Let $m_A$ be the physical terminal upper minmax against independently randomizing opponents. Define
+
+$$
+M_t=\max_{d\in D_t}a_t(d),\qquad
+B_t=\max\left\{Q_t,\max_{d\notin D_t}\big(a_t(d)+s_t m_A\big)\right\}.
+$$
+
+Omit empty choices. Put $S_t=\prod_{u<t}s_u$. The infimum, over all off-support surviving responses, of $A$'s root terminal best-response value is
+
+$$
+U_A=\sup_T\left\{\sum_{t<T}S_t M_t+S_T B_T\right\}.
+$$
+
+A finite $T$ is feasible if an allowed continuing letter exists at every earlier date and there is an exercise choice at $T$. Never exercising is feasible if there is an allowed letter throughout. In that case use the infinite sum with zero terminal term. Dates after a sure rival quit can be dropped. This formula charges a surviving unsupported letter only at the true minmax. A pure quitting action always pays its actual receipt, including simultaneous rival quits.
+
+For the upper bound reset to a common physical punishment capping $A$'s terminal payoff by $m_A+\eta$ after every surviving unallowed letter. A first such alarm can occur only once. Before exercising, the rival draws at each surviving date are independent of $A$'s letters and private behavior. Sample the deviator's plan on a hypothetical all-rivals-wait path, including the deviator's own past random letters. Conditional on that plan its first exercise date is fixed. Independent rival draws contribute exactly $S_t$ at a date reached before that exercise. The expected value is at most the displayed supremum plus $\eta$. Conversely, for any proposed off-support completion, follow the maximizing allowed letters up to any fixed $T$, then take the best exercise. After a surviving unallowed letter, $A$ can secure at least $m_A-\eta$ in best response to those particular opponents. These choices need only be made after the finitely many histories at this date. Sending $\eta$ to zero proves the infimum formula. This includes unrestricted deviations depending on all observed letters. The continuation after an allowed surviving letter is fixed by the stated calendar, including histories assigned zero probability by $A$'s prescribed quit law.
+
+## The date-specific letter feasibility test
+
+For fixed quit laws and allowed sets $D_t$, the simultaneous selection of all mixtures $z_t$ reduces to linear inequalities. Use a formal dummy letter at dates where $A$ is required to quit and $D_t$ is empty. Let $H_i(z)$ be honest expected terminal payoffs. Their summands are affine functions of the current $z_t$ because the probability of reaching the date depends only on the quit laws. Each absolute series is uniformly summable in $z$ for this fixed calendar. Indeed the bound at a date is the bounded payoff range times that date's letter-independent absorption probability.
+
+For a rival $j$, write $P_{j,T,q}(z)$ for its payoff from waiting until date $T$ then using true quit label $q$. Include waiting forever. Every such quantity is affine in $z$ with a uniformly summable series. Its weights are survival of the opponents while $j$ waits and their probability of a quit, plus the possible terminal term at $T$. The best response equals the supremum of these quantities even if the rival may condition on all previous letters. At a surviving date, $A$'s previous letters can randomize the rival's next decision but predict nothing about future opponents' draws. The finite-horizon Bellman recursion with a zero terminal cutoff therefore admits a deterministic date-based optimal policy. This follows by backward induction: wait and each quit label have date-specific expected scores independent of the public letter history. Nonnegativity gives the infinite-game supremum by taking increasing cutoffs; any finite-cutoff deterministic plan extends to a deterministic wait-then-quit plan, and truncated expectations for each fixed infinite deviation converge to its terminal expectation. Rivals' off-path waits continue to face the calendar even if the rival was originally prescribed to quit surely. The test describes exactly the stated class of completions. More elaborate punishments for detectable rival deviations may enlarge the feasible set.
+
+Consequently the infimal terminal regret, optimizing letters and the allowed off-support responses, is the minimum over $z$ of the maximum of the following family, with the maximum understood as a supremum:
+
+$$
+U_A-H_A(z),\qquad
+P_{j,T,q}(z)-H_j(z)\quad\text{for all }j,T,q.
+$$
+
+Upper-minmax punishments might attain only the infimum; any added positive tolerance suffices. This is a compact convex problem, including genuinely mixed or date-dependent letters and macroscopic rival hazards. Product topology suffices since the absolutely summable bounds make every displayed affine comparison continuous. If this closed system of inequalities is infeasible at $\varepsilon$, some finite collection already has no common solution at that tolerance, by compactness. Failure to attain an exact upper-minmax punishment at the optimum is a separate issue and need not admit such separation. Finite-dimensional separation, applied to the compact convex image of this finite list, gives nonnegative weights of sum one such that the weighted comparison exceeds $\varepsilon$ for every $z$. To minimize that weighted comparison one chooses a minimizing letter separately at every date, by absolute summability. Thus a weighted collection of honest-versus-deviation comparisons can rule out *all* letter redesigns for a fixed calendar. If a sequence of calendars passes at vanishing tolerance, approximate minmax continuations and compactness give an ordinary uniform equilibrium payoff: every fixed honest average converges to its terminal payoff, and every horizon-dependent deviator's average is at most its terminal expectation up to a bounded single-date convention.
+
+## Two sharp tests at positive hazard
+
+**Survival can make a suboptimal current letter implementable.** A rival $B$ can wait or quit with either tag $u,v$, and receives one on every absorption. Player $A$ has letters 0,1 plus an always-available quit that pays it $1/8$ in every tuple. Against tag $u$, letters 0 and 1 pay $A$ respectively $1/4$ and $3/4$. Against $v$ both pay $3/4$. The physical minmax of $A$ equals $1/8$, attained by $B$ waiting forever. In the ordinary quotient freezing letter 0, let $B$ try $u$ with probability $p$ at date one, and quit with $v$ surely at date two on survival. Player $A$ waits. This is an exact terminal equilibrium for every $p$. The best possible physical completion with the same prescribed pure letters is terminal Nash exactly when
+
+$$
+p(3/4-1/4)\le(1-p)(3/4-1/8),\qquad p\le 5/9.
+$$
+
+Indeed date-one letter 1 earns $3/4$ on a simultaneous quit and can guarantee $1/8$ on survival. Honest letter 0 earns $1/4$ on a quit and obtains $3/4$ on survival. True quits and date-two moves add no other comparison. The true-minmax punishment attains the bound. At $p=1/2$ detection therefore works despite a positive immediate payoff advantage from the unprescribed letter. At $p=3/4$ a fixed gain of $7/32$ survives every possible punishment. In this particular game choosing the better letter at date one repairs the calendar.
+
+**Even redesigning every letter can fail for a legitimate one-wait equilibrium.** Player $A$ has two continuing bits. Player $B$ waits or quits with a bit. A $B$ quit pays $A$ $3/4$ for a match, $1/4$ otherwise, and pays $B$ the complementary receipt. Optionally give $A$ a genuine quit paying it $1/8$ in every tuple and giving $B$ $1/2$ there. In the ordinary quotient freezing independent fair letters for $A$, $B$ quitting with bit 0 at date one, and $A$ waiting, is an exact terminal Nash equilibrium. $B$ obtains $1/2$ on every actual quit against the frozen letter; delaying or changing the bit does not improve that payoff.
+
+Now keep the quit choices but redesign $A$'s letter distribution in the physical game. If $z$ is its initial probability of letter 0, $A$ can gain $(1-z)/2$ by prescribing letter 0 surely. Player $B$ can gain $z-1/2$ by changing the quit tag to 1. Both deviations absorb immediately. Their maximum is at least $1/6$, attained in these two comparisons at $z=2/3$. The weighted average with weights $2/3$ on $A$ and $1/3$ on $B$ is exactly $1/6$ for all $z$. No later punishment, history-dependent letter rule or deterministic phase refinement can erase this witnessed gain at the initial simultaneous move. The actual game has an ordinary equilibrium with independent fair bits and an immediate $B$ quit. A general reduction must therefore select the rivals' probabilities and tags jointly with the controller's letters, or change the physical implementation.
+
+## Public letter histories cannot always be discarded
+
+Here is a distinct limitation on which payoff vectors the calendar class can recover. Player $A$ has two continuing letters. Rivals $B,C$ can wait or quit with either tag. If both quit with 0, pay $(1,1,1/2)$; if both quit with 1, pay $(1,1/2,1)$. All unmatched or solo quitting events pay every player $1/8$. Live flow is zero. At date one the rivals wait and $A$ draws a fair public letter. At date two the rivals quit simultaneously with the observed tag. Its terminal equilibrium payoff is $(1,3/4,3/4)$. The controller obtains one for either letter. A premature or mismatched rival quit receives $1/8$.
+
+In any date-only calendar which ignores earlier letters, the rivals' planned first quit dates and tags on the all-wait path are independent. Let $p_z,q_z$ be their respective masses on finite date/tag pairs. Approaching $A$'s payoff one requires $\sum_z p_zq_z\to1$. Then $\max_z p_z\to1$; choosing a maximizing atom gives $q_z\to1$ there as well, since the contribution from other atoms is at most $1-p_z$. Thus the conditional tag is asymptotically concentrated on a single value along each sequence member. The other players' expected payoffs cannot approach the interior pair $(3/4,3/4)$. This failure already concerns honest payoff recovery. The same table permits pure equilibria, so the example does not preclude selecting a different physical payoff.
+
+## Scope
+
+These calculations sharpen the [rare-attempt transfer](narrow-rectangle-frozen-letter-transfer.md) and the [date-specific envelope comparison](narrow-date-specific-letter-selection.md). The current test uses an actual frozen quotient and actual physical payoff comparisons; a joint maximization over unrevealed rival bits would give a different game. It supplies a selection test and exact failure witnesses, leaving open whether the one-wait existence hypothesis always provides at least one suitable calendar, or whether some narrow physical game has no equilibrium payoff implementable by any such date-only calendar. An independent review reconstructed the root best response, the compact selection test, and both numerical fractions. These are paper arguments. No solver, build or Lean process was started.

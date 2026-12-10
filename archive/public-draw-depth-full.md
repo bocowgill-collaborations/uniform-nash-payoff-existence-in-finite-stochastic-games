@@ -1,0 +1,53 @@
+# A necessary lower tail on public disclosures in a counterexample
+
+This reduction applies to arbitrary finite live-stage rewards and transition kernels. Normalize rewards to [0,1]. Collapse already solved states at their stored physical payoffs, as in [the state reduction](full-game-obstruction.md). Assume there is at least one live state and every remaining live state lacks an ordinary uniform Nash payoff. Define
+
+$$
+ d=\inf_{s\ {
+m live},\,\sigma\ {
+m ordinary}}\
+       \liminf_{N\to\infty}\sum_i
+       [\operatorname{BR}_i^N(s,\sigma_{-i})-\gamma_i^N(s,\sigma)] .
+$$
+
+Here BR maximizes over all behavioral deviations at that horizon. The [fixed-profile subsequence transfer](subsequence-equilibrium-transfer.md) and finiteness of the live state set imply d>0. This dependency is a paper theorem. It is essential since the expression takes a common subsequence for one fixed profile.
+
+Extend the game by online public disclosures before actions, allowing standard Borel labels, arbitrary correlation through publicly known prior labels, and independent behavioral moves given public information. The public protocol can be stopped on absorption. First suppose every opportunity to draw is determined by the physical history and previously seen labels before drawing the new label. Subsequent opportunities can occur at unbounded public stopping times. Let J count draws while live under an honest fixed public profile at a live root. Set p_j=Pr(J≥j), p_0=1, and let R be its liminf of the sum of finite-horizon regrets, now against deviations observing the signals. All such quantities refer to this same profile. Let n be the number of players.
+
+**Claim.** With e.g. F(x)=n(x+2√((n+1)x)), we have
+
+$$
+ d p_j\le R+p_jF(p_{j+1}/p_j)\qquad(p_j>0).
+$$
+
+Let c∈(0,1) solve F(c)=d and set H=F'(c)>0. Then for every j≥0,
+
+$$
+ p_j\ge c^j-\frac{R}{H}\frac{1-c^j}{1-c}.
+$$
+
+If J≤K almost surely in honest play, this forces
+
+$$
+ R\ge \frac{d c^K}{1+(d/H)(1-c^K)/(1-c)} .
+$$
+
+Thus a universal public-equilibrium theorem with at most o(log(1/R)) effective draws, in every reduced game at arbitrarily small actual positive regret, would settle the original ordinary conjecture. One can instead use a stated accuracy bound e→0 and depth o(log(1/e)) when R≤ne. In particular, a fixed number of draws suffices, independently of their label cardinalities or their dates. The conclusion concerns existence and allows selecting another target payoff. Almost surely finite depth and a bounded honest expected number of disclosures do not contradict the displayed necessary lower tail.
+
+**Local erasure.** At a fixed live public history x immediately after a disclosure, count only future draws. Use the root as x for j=0. Let q(x) be the honest probability of another draw before absorption and let r(x) be the liminf of the sum of continuation regrets. An ordinary profile follows the given prescription until that first new opportunity, then identifies a deviator and uses a physical uniform upper-minmax punishment. Before that alarm the state, actions and prescribed distributions are ordinary. The honest payoff change is at most q(x). For any tolerance slack η, public identification bounds wrong attribution under every one-player deviation by 2√((n+1)(q(x)+η)), encoding chance as a public participant, padding deterministically after the alarm, and reassigning its label when necessary. Against the public rivals in the original profile the deviator after the alarm can achieve the ordinary finite-residual-horizon upper minmax. Indeed condition on each current public label; the conditional rival law is a product, and the maximizing finite choice for current reward plus remaining ordinary minmax gives the lower bound by backward induction. The corresponding ordinary punishment costs at most another 2η for long residual horizons and a fixed O_η(1/N) for short ones. The alarm has no deadline. Its common prefix and the punishment themselves are independent of the evaluation horizon. See [the full erasure estimate](rare-public-signals.md) and [Alon et al., Theorem 2.6](https://web.math.princeton.edu/~nalon/PDFS/blamej.pdf). It follows that d≤r(x)+F(q(x)) by first taking the liminf and then the slack to zero. No selection of these ordinary profiles jointly across x is needed.
+
+**Stopping-line comparison.** Choose root horizons N_l attaining R. At the jth actual draw, conditional on its finite public date T and the revealed label, a deviator can change its next action and use a finite-horizon best reply on the residual tree. Measurability follows from finite-horizon backward induction with finite physical actions and integration against the public kernels, with a fixed ordering to select maximizing actions. One can use at most one bundled draw per date or an equivalent pre-action disclosure kernel. Restrict attention to draws before absorption. Following honestly up to this stopping line is an admissible strategy. At each N_l, the root sum of regrets bounds the integral of the nonnegative continuation sum weighted by (N_l−T+1)/N_l on T≤N_l. For each fixed finite T these weights approach one, and the residual horizons tend to infinity. Fatou bounds the integral of r(x) against the subprobability law on the jth postdraw history by R. For j=0 this is the definition. Integrate the local erasure inequality and use concavity of F plus the tower law for q(x). This gives the claim. The tangent bound F(x)≤d+H(x−c) gives p_{j+1}≥c p_j−R/H. If p_j=0, the integrated inequality is trivial and the same recurrence holds. Iterate. At honest depth K, q(x)=0 at the Kth draw almost everywhere, hence d p_K≤R. Combining yields the last bound. Previously solved states can be restored one at a time with the actual uniform continuation witnesses; the error for a short remaining horizon is O(1/N), permitting arbitrary hitting times.
+
+For an unannounced random arrival with a distinguished default label, use the [likelihood-alarm proof](rare-public-signals.md) at each x: continued silence may itself carry information. Its finite-horizon estimate gives the same theorem with F(x)=n(3+2√(n+1))x^{1/3}, counting nondefault public messages. The hypotheses require that each default continuation be computable from the public history; a private recommendation is outside this model. Constant or redundant public labels may first be removed when their removal is actually shown to preserve incentive bounds.
+
+**The source obstruction.** The [general correlated theorem](https://www.math.tau.ac.il/~eilons/correl8.pdf) uses fresh private recommendations. The [cheap-talk implementation](https://www.math.tau.ac.il/~eilons/2012GEB.pdf), Corollary 12 and Definitions 6–8, uses private communications or pre-shared private information. In its finite version the bound is per communication phase. Neither supplies the public depth criterion. Even for the public quitting construction at [Solan and Solan, §2.5.2](https://arxiv.org/pdf/1707.02598#page=13), revealing the schedule of future mode switches to reduce depth has a fixed incentive cost:
+
+* In mode w=(0,0,2,0) the next switch has probability ε/(6+ε) at a draw. Otherwise a fresh label names player 1, 2 or 4 with conditional probabilities 1/6, 1/6 and 4/6, and that actor attempts independently with probability ε. With public knowledge only as prescribed, player 4's honest expected payoff is 0.
+* Presample the signal sequence on the hypothetical surviving path and reveal just whether the next L draws contain no switch. This event E has probability (6/(6+ε))^L. Conditional on E the mean payoff to 4 on an absorption in those L moves is −1/3, and conditional on survival the next mode has the original mean 0. Quitting immediately on E instead pays at least −Mε for a bound M on adverse simultaneous rewards. Following the original strategy otherwise gives an unconditional gain at least Pr(E)([1−(1−ε)^L]/3−Mε). For L=ceil(1/ε) this tends to exp(−1/6)(1−exp(−1))/3>0.
+* Before any absorption the next switch occurs with probability exactly 1/7, at either mode. The same disclosure after K honest switches lets one fixed player, chosen by the parity of K, gain at least 7^(−K) times the preceding bound. Thus that particular replacement needs order log(1/ε) online switches before advance disclosure. It gives no lower bound for a different equilibrium of the physical game.
+
+Independent readers reconstructed the stopping-line inequality and identified the explicit information leak in the primary construction. This is a paper proof. The remaining general obligation is an ordinary construction or a public construction with a suitably small tail, with unchanged independent conditional private moves. No general result supplying that hypothesis has been identified.
+
+At any first live public prefix where the conditional chance of any further draw is at most a, the same stopping argument gives a reach probability of at most R/(d−F(a)) when F(a)<d. Moreover the probability of never absorbing while receiving finitely many draws is at most R/d. At date t let A_t be the event of a future draw, and use its conditional probability given the current pre-draw history. For each fixed M≤t, the indicators of infinitely many draws and of A_M sandwich the indicator of A_t. Conditional martingale convergence, followed by M→∞, shows that these conditional probabilities converge to the indicator of infinitely many draws. Charge the local erasure bound at each deterministic date while live, then use Fatou. A separate survivor-occupation argument can give a stronger nonabsorption exclusion in a reduced game. The interest here is in the tail before absorption.
+
+For the displayed alternating construction, a deviator faces at least ε/3 rival quitting probability on every nonswitch trial. Its probability of reaching the next flip before absorption is therefore at most 1/3, uniformly in its behavior. Revealing the remaining schedule after K actual flips costs at most the payoff range times 3^(−K) in extra regret. Combined with the lower bound this gives logarithmic necessary and sufficient depth for this specific disclosure procedure, up to fixed factors. Conditional on a nonswitch trial, the public role can also be removed: let the named candidates mix independently with hazards ε/6, ε/6 and 4ε/6. The first-rival-event discrepancy per trial is O(ε²) by the singleton and pair probabilities, and honest or any unilateral survival on nonswitch trials has expected length O(1/ε). Coupling therefore costs O(ε) uniformly against deviations ignoring the removed labels, which are the admissible deviations in the new protocol. This leaves the online information in the mode switches.

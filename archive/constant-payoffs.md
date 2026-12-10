@@ -1,0 +1,29 @@
+# Constant equilibrium payoffs under cooperative communication
+
+Assume that the directed graph with an edge $s\to s'$ whenever some joint action gives positive probability to $s'$ is strongly connected. Let $\mathcal O$ be the nonnegative normalized arrays $\pi(s,a)$ satisfying
+$$
+    \sum_a\pi(z,a)=\sum_{s,a}\pi(s,a)P(z\mid s,a).
+$$
+Let $g(\mathcal O)$ be the image under the linear map taking an occupation to its stage reward vector. Define
+$$
+b_i(k)=\max_s\inf_{\sigma_{-i}}\sup_{\tau_i}
+       \mathbb E_{s,\tau_i,\sigma_{-i}}\sum_{t=1}^k g_i(s_t,a_t),
+\qquad \kappa_i=\inf_{k\ge1} b_i(k)/k.
+$$
+Opponents randomize independently given the observed history.
+
+**Theorem.** The set of state-independent uniform equilibrium payoffs is exactly
+$$
+             g(\mathcal O)\cap\{w:w_i\ge\kappa_i\text{ for every }i\}.
+$$
+This is a folk-theorem argument. When statewise uniform minmax values $m_i(s)$ are used, $\kappa_i=\max_s m_i(s)$. The possible emptiness of the intersection matters for the general question. [Neyman's minmax definitions](https://ratio.huji.ac.il/files/dp295.pdf) · [Solan, §10, state-independent minmax in a closed communicating class](https://arxiv.org/pdf/1703.04026#page=48)
+
+**Necessity.** The finite-prefix occupation balance residual in each state is at most $1/N$, by telescoping the expected state indicators. Taking increasingly accurate witnesses and sufficiently long horizons gives an invariant occupation with payoff $w$. At each large horizon the profile caps any deviator's average by $w_i+2\varepsilon$ at all starts, hence $\kappa_i\le w_i$. Restarting an approximately minimizing finite block at the observed state gives subadditivity of $b_i(k)$; its asymptotic average therefore equals its infimum. Repeating a selected finite block gives the same uniform punishment bound from every start, up to boundary terms. Conversely the statewise uniform upper and lower minmax inequalities in Neyman's definition bound the finite-horizon minmax from both sides; taking the maximum of finitely many states proves the equality with $\max_s m_i(s)$.
+
+**Constructing a pure public plan.** In the positive support of any invariant occupation the induced stationary chain has only closed recurrent classes (transient states have stationary mass zero). Distinct classes split the occupation into a convex combination. At an extreme occupation there is consequently one such class. If it has $k$ states, there are at most $k$ independent normalization and balance constraints on its positive coordinates: one of the $k$ balance equations is redundant, and balance outside the set is automatic since none of its supported transitions exits. More than $k$ positive coordinates would allow nonzero perturbations in both directions preserving feasibility, contrary to extremality. There is therefore exactly one positive joint action at each state. Each extreme occupation can be played by a pure stationary policy in one recurrent class.
+
+Express the desired occupation as a finite convex combination of extreme points with positive coefficients $\alpha_j$. Choose a base state in each such class. To reach a specified base from any state, prescribe a pure action giving a positive-probability move along a shortest path. There is a positive lower bound on reaching the base within $|S|$ stages, uniformly over starts. Repeated blocks give a uniform finite mean hitting time. Cycle through the selected bases in fixed order: route to the base, then play its pure recurrent policy for $\lfloor L\alpha_j\rfloor$ stages. Use sufficiently large $L$ that each block is nonempty. The finite augmented Markov chain has one recurrent class, since the same first-base start of a full cycle is reachable from every valid initialization and every visited phase. Mean routing time and total expected routing payoff per cycle are bounded independently of $L$. The mean reward in each long recurrent block approaches its prescribed extreme reward by finite-chain Cesàro convergence. The renewal-reward ratio, or the invariant occupation of this augmented chain, therefore gives a start-independent gain $\mu\to w$. The plan is deterministic conditional on the public state and memory; it needs no correlation device.
+
+**Trigger at the first mismatch.** For each player the finite unichain has a bounded bias $h_i$ with $g_i-\mu_i=h_i-Ph_i$. Telescoping the stopped increments bounds the expected sum of compliant rewards up to the last compliant stage by $\mu_i$ times expected compliant duration plus $\operatorname{span}(h_i)$. For precision at the stopping stage, reveal the deviator's current action before drawing that stage's independent state transition: membership of a stage in the compliant prefix is then known before its transition, so summing the conditional bias identity is valid. A first mismatch identifies the deviator publicly; allow a bounded one-stage error there. Starting in the actual next state, use a block of length $k_i$ with $b_i(k_i)/k_i\le\kappa_i+e$ and approximately minimizing opponents, and repeat it from the observed state. Any remaining duration $l$ gives total at most $l(\kappa_i+2e)+2M k_i$, where $|g_i|\le M$. This holds for every continuation deviation. Choose $L$ with $\|\mu-w\|_\infty\le e$. Since $w_i\ge\kappa_i$, on-path payoff error and unilateral gains are $O(e)+O(1/N)$, with finite constants uniform over all states and deviations. Taking $e$ sufficiently small followed by a single sufficiently large threshold proves sufficiency.
+
+The two-state prize game in [the clock and information note](boundary-and-information.md) has incompatible worst-state floors $(1,1)$, while every occupation has total payoff 1. It admits state-dependent equilibria. The [two-guard reduction](communicating-reduction.md) shows that arbitrary games can give rise to this failure of the constant-payoff approach, even with deterministic two-stage cooperative access.
