@@ -18,6 +18,8 @@ The [frozen target](target-and-sources.md) fixes the definitions and quantifiers
 
 ## Chronological record
 
+- [December 11 handoff and active proof obligations](current-campaign.md) · [Final campaign snapshot](../archive/DEC11_VIABILITY_HANDOFF.md) · [Detailed viability and existence notes](../archive/DEC10_VIABILITY_PICKUP.md)
+
 - [Early handoff and source audit](../archive/HANDOFF.md)
 - [Proof attempts and intermediate claims through November 27](../archive/PICKUP.md) · [November 27 checkpoint](../archive/NOV27_HANDOFF.md)
 - [State-dependent prices, asymmetric floors and communicating regions through November 29](../archive/NOV29_HANDOFF.md)
@@ -26,4 +28,4 @@ The [frozen target](target-and-sources.md) fixes the definitions and quantifiers
 
 The underlying notes include proofs, independent reconstructions, candidate constructions, and examples that disprove a proposed implication. A paper proof has the scope stated in its source. A Lean declaration establishes its exact encoded statement. Use [Results and verification](results.md) to connect the two.
 
-The [December 10 checkpoint](../archive/DEC10_FINAL_HANDOFF.md) gives the current obligations and verification scope. It includes the general priced-draw tests, the compulsory simultaneous-quit theorem and its first constructive cases.
+The [December 10 checkpoint](../archive/DEC10_FINAL_HANDOFF.md) gives the obligations and verification scope from the preceding checkpoint. It includes the general priced-draw tests, the compulsory simultaneous-quit theorem and its first constructive cases.

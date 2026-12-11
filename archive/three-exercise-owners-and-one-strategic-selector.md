@@ -1,0 +1,71 @@
+# Uniform Nash existence with three binary exercise owners and one strategic prize selector
+
+**Theorem.** In a one-live-state game, let at most three owners independently choose whether to exercise and let one additional player simultaneously choose any of finitely many labels. Every nonempty coalition of exercising owners ends play at a permanent conditional mean payoff. All actions are public. Every player's live flow, every player's prize on each singleton, and every player's prize on simultaneous exercise may depend arbitrarily on the label. Then a uniform Nash equilibrium payoff exists, against arbitrary unilateral behavioral deviations, with one profile for all sufficiently long horizons at each tolerance.
+
+Here is a sharper form allowing arbitrarily many owners. Denote the physical uniform upper minmax of actor $i$ by $m_i$, the selector by 0, the live flow by $g_i(a)$, the prize of coalition $J$ by $r_i^J(a)$, and an owner's own solo prize by $s_i(a)=r_i^{\{i\}}(a)$. Write the same functions at a label mixture for their means. It is enough that **some** mixture $y^\dagger$ satisfies
+$$
+g_0(y^\dagger)\ge m_0,\qquad
+r_0^j(y^\dagger)\ge m_0\quad\hbox{for every singleton }j,\qquad
+|\{i:s_i(y^\dagger)\ge m_i\}|\le3 .
+$$
+Such a mixture satisfying the first two conditions always exists. Indeed the maximin mixture of the finite matrix of singleton and live rows meets them: rival owners realize any lottery over singleton rows asymptotically with rare independent hazards, and scaling their odds to the discount weight gives the optional live row. The independent-opponents' discounted upper minmax converges to the uniform upper minmax. See the [full security proof](freezing-a-strategic-prize-selector.md#the-selectors-security-calculation) and [Neyman, Corollary 1(a)](https://ratio.huji.ac.il/files/dp295.pdf#page=38).
+
+## Physical bounds and the calibrated fixed point
+
+At any fixed label mixture $w$, if $s_i(w)<m_i$, then $g_i(w)\ge m_i$ and $r_i^j(w)\ge m_i$ for every $j\ne i$. Opponents all waiting and drawing fresh $w$ cap $i$ at $\max(s_i(w),g_i(w))$. One rival $j$ exercising with a small constant probability $a>0$ per date instead caps it at $\max(s_i(w),r_i^j(w))+O(a)+O(1/(Na))$. Its own first cash can collide with $j$ only with conditional probability $a$, the current label is independent of that choice, and expected live time is at most $1/a$. Send the horizon to infinity before $a$ to zero.
+
+Let $\lambda,\eta>0$ tend to zero. At candidate independent owner marginals $p$, write $P(J)$ for coalition probabilities, $S=P(\varnothing)$, and $e=1-S$. Fix a continuous $t=t_\lambda(e)$ equal to one for $e\le\sqrt\lambda$, zero for $e\ge2\sqrt\lambda$, and affine in between. A selector proposal $y$ defines the **same** mixture
+$$ w=t y^\dagger+(1-t)y $$
+for every owner's payoff on every outcome. For an owner use terminal table $r_i^J(w)$ and an artificial live flow $b_i^\eta(w)$. This flow is $s_i(w)-1$ if $s_i(w)\ge m_i$, is $g_i(w)$ if $s_i(w)\le m_i-\eta$, and interpolates continuously in the strip. For definiteness the weight on $s_i(w)-1$ is $\min(1,\max(0,1+(s_i(w)-m_i)/\eta))$. The flows are uniformly bounded.
+
+Construct an auxiliary fixed point as follows. Against the input rivals each owner best responds for the normalized discount weight $\lambda$ holding $w$ and its artificial flow fixed. For a responding stationary product its payoff is
+$$
+\frac{\lambda S b_i^\eta(w)+\sum_{J\ne\varnothing}P(J)r_i^J(w)}{\lambda S+e}.
+$$
+It is a ratio of affine functions of its own marginal with strictly positive denominator, so the best responses form a nonempty compact convex set. They solve the scalar discounted control problem against the fixed opponents, also for behavioral responses. The selector's proposal correspondence chooses a maximizer over $y'$ of
+$$
+\lambda S g_0(y')+\sum_{J\ne\varnothing}P(J)r_0^J(y').
+$$
+All these correspondences have closed graph and convex compact values. Kakutani yields a common fixed point, treating $w$ as an input when computing responses and updating it by the displayed continuous formula. In particular an owner cannot alter its label table by changing its action in a response calculation. This fixed point is auxiliary; the implemented strategy will use only physical label draws.
+
+If $e=0$ at any point so obtained, then $w=y^\dagger$ and no owner can satisfy $s_i(w)\ge m_i$, because it would strictly prefer cash to artificial live flow $s_i(w)-1$. Thus $g_i(w)\ge m_i>s_i(w)$ for all owners. Its selector flow covers $m_0$. The [all-wait construction](freezing-a-strategic-prize-selector.md#all-wait-branch) uses fresh $w$, monitors the selector's mean live flow over growing deterministic blocks and punishes a detected excess. It delivers the all-wait payoff uniformly. Otherwise use a convergent subsequence of positive-hazard fixed points, with limits for the marginals, $t$, and required prices.
+
+## If the limiting hazard is positive
+
+Here $t=0$ eventually and $w=y$. The limit comparisons for the selector are its true terminal comparisons. The owner live adjustments disappear from their one-step Bellman comparisons. Score all-wait at the limiting stationary conditional terminal payoff vector and each exit at its physical receipt. Every actual single-stage override satisfies the resulting superharmonic inequality. Two positive owner hazards bound the expected absorption time geometrically even for any single deviator; iteration proves exact terminal Nash and physical $O(1/N)$ payoff and regret errors.
+
+If $j$ has the only positive limiting hazard, its terminal receipt is $s_j(w^*)$, with $w^*$ the limiting mixture. Necessarily $s_j(w^*)\ge m_j$. Otherwise for sufficiently small parameters its artificial flow is its physical flow against the fixed label mixture, and its discounted stationary best-response value is at least its original discounted upper minmax, converging to $m_j$. This contradicts its limiting payoff. Use the limiting stationary plan for $K$ live dates, then punish $j$ if all these dates are survived. Against any other player, the deadline probability is at most $(1-p_j^*)^K$. Against $j$, any predeadline cash gives $s_j(w^*)$ in expectation conditional on reaching that date and choosing cash before the fresh label draw, and its punishment guarantees at most $m_j$ plus the chosen tolerance. First take $K$ large, then all horizons above a common punishment and prefix threshold.
+
+## Estimates that remain valid at every small-hazard scale
+
+Suppose $e\to0$. By independence, the conditional probability of multiple quits given any quit is $O(e)$. Pass to a limiting conditional identity lottery $\theta$ on the singleton owners, and write $F_i$ for an owner's conditional terminal mean under $p,w$ at each finite point. Then
+$$ F_i\longrightarrow \sum_j\theta_j r_i^j(w^*) . $$
+At each point either $s_i(w)<m_i$, in which case the physical bounds on rival singleton rows give $F_i\ge s_i(w)-O(e)$, or $s_i(w)\ge m_i$ so its artificial live flow equals $s_i(w)-1$. Immediate cash in the latter case pays at least $s_i(w)-Ce$ for a common $C$. Multiplying the discounted best-response bound by $\lambda S+e$ gives
+$$ e(F_i-s_i(w))\ge -Ce^2+\lambda S(1-Ce). $$
+Therefore $F_i\ge s_i(w)-O(e)$ in both cases for small $e$. This step does not divide a fixed error by a vanishing hazard. In particular the limiting singleton lottery weakly covers *each* owner's own solo alternative at $w^*$.
+
+If $s_i(w^*)<m_i$, its live flow is eventually physical against the fixed $w$ and its discounted best response is at least the physical discounted upper minmax. Its cash value is $s_i(w^*)+o(1)$, strictly below that bound, so its equilibrium marginal gives cash zero probability eventually. A positive cash marginal in an optimal stationary discounted response makes immediate cash optimal at that live state. Thus $\theta$ is supported on owners affordable at $w^*$.
+
+## If the calibration tends to the security mixture
+
+If $t\to1$ then $w^*=y^\dagger$. Form the matrix $A_{ij}=r_i^j(y^\dagger)-s_i(y^\dagger)$. Its diagonal is zero. The preceding branch supplies $A\theta\ge0$, with $\theta$ supported on the at most three affordable owners. The [three-owner classification](three-owners-with-a-strategic-prize-selector.md#a-finite-alternative-on-the-singleton-columns) provides a bounded nonnegative complementary path on those owners. A nonnegative column gives a sole volunteer; otherwise a full-support feasible matrix either gives a constant zero stock or a genuine three-phase cycle. For every omitted owner, all used singleton prizes cover its physical floor, so appending the discounted future receipts gives its bounded nonnegative centered stock.
+
+Keep the **same label mixture $y^\dagger$ on every physical trial**, announced or otherwise. The [physical path calendar](freezing-a-strategic-prize-selector.md#lifting-the-gradual-branch) applies: all singleton selector rows cover $m_0$, each owner's unilateral solo always has conditional mean $s_i(y^\dagger)$, and each potential sole volunteer is physically affordable. The proof only uses these hypotheses for its implementation. Monitoring the public labels deters a selector who prefers another label at a particular trial. The horizon-uniform estimates include false alarms against an owner who chooses when to cash based on past labels. This constructs the required physical profile in this branch.
+
+## If the calibration stays away from one
+
+If $t\to t^*<1$, then eventually $e>\sqrt\lambda$, and $\lambda/e\to0$. The discounted and conditional terminal means have the same limit. Each $\theta_i>0$ forces a supported cash move eventually, whose value tends to $s_i(w^*)$. Set
+$$ u_k=\sum_j\theta_j r_k^j(w^*) \quad\text{for every actor }k. $$
+All owners have $u_i\ge s_i(w^*)$, with equality for positive $\theta_i$. The limit selector proposal $y^*$ maximizes $\sum_j\theta_jr_0^j(y)$ since its discounted comparison can be divided by $e$ and the live term then vanishes. This objective is at least $m_0$ at $y^\dagger$, hence at $y^*$ as well. For a single selector it is **affine in its actual marginal**, so $w^*=t^*y^\dagger+(1-t^*)y^*$ also delivers $u_0\ge m_0$. Individual singleton rows at $w^*$ may fall below $m_0$.
+
+To implement, use repeated short cells of operational length $h$ in the live state. Assign singleton mass $(1-e^{-h})\theta_j$ to successive public trials for $j$, using the assigned mass divided by the within-cell probability of reaching that trial as its hazard. Use fresh independent $w^*$ **at every trial**. At cell boundaries the nominal terminal prices are exactly $u$ since each cell has conditional identity law $\theta$ and the surviving continuation is $u$. At any intermediate date the price differs from $u$ by $O(Mh)$ for absolute payoff bound $M$. In particular the selector's continuation covers $m_0-O(Mh)$ even if particular rows pay it less.
+
+Through a finite number of cells ending at operational time $T$, monitor the selector's cumulative scores $p[r_0^j(a)-r_0^j(w^*)]$ for trial hazard $p$. Punish it after the first upper crossing of $\eta'$ on survival. Its honest score tape has mean-zero independent increments with total variance at most $4M^2Th$, so the probability of false alarm is at most $4M^2Th/(\eta')^2$ even under any owner deviation. Under selector deviation the expected one-date excess over nominal price equals its score, scoring the surviving child at its nominal price. Telescoping until exercise, alarm or endpoint bounds its accumulated excess by $\eta'+2Mh$, with the last crossing or absorbing score included. Substitution of punishment costs at most $O(Mh)$ plus its accuracy. A deviating owner exercising at any date gets at most $s_i(w^*)+O(Mh)$: the $O(h)$ collision probability is the only departure from its own solo conditional mean. That excess is charged at most once. Declining an intended trial costs $p\,O(Mh)$ since $u_i=s_i(w^*)$ for its assigned owner. Summing these refusal charges gives $O(MTh)$.
+
+With two or more positive shares, every deviator faces a rival whose cumulative operational exercise hazard grows without bound, so the finite endpoint's effect can be made arbitrarily small by increasing $T$. A selector deviation also cannot change honest owner hazards. With one positive share $j$, use a final certain $j$ exercise offer, followed by physical minmax punishment of $j$ after public refusal. It is affordable at $w^*$ by the small-hazard support argument. Others reach the final offer with probability at most $e^{-T}$. Finite physical prefix flows contribute $O(M\,\mathrm{length}/N)$; every punishment is chosen in advance with a single residual-horizon threshold. Choose $T$, then the monitoring threshold and $h$, then the physical horizon threshold, in that order. At each tolerance the resulting profile works from the one live state and all absorbing starts for every sufficiently large horizon.
+
+## Scope and obstruction
+
+This proves free equilibrium existence for the stated selector class, including label dependence of an owner's own solo prize. The [private recommendation example](private-selector-schedule-and-owner-preemption.md) explains why letting an owner's solo label depend on the announced volunteer creates a different unilateral cash opportunity. The calibration above avoids that problem by using a single label distribution on every physical date of the entire branch. A [different disclosure argument](three-quitting-owners-with-disclosure-in-the-auxiliary-game.md) handles multiple strategic selectors when owners' own solo prices are label-independent. With several independent selectors an interpolation of whole product laws need not be a product law, while interpolation of the individual marginals introduces cross terms. With four or more affordable owners the singleton feasibility test need not provide a complementary path. With several live states the common one-state hazard normalization also needs replacement. FC #7957 remains unresolved.
+
+This is a paper proof. The [Lean monitoring estimates](rare-trial-monitoring-verification.md) cover specific geometric block inequalities. Neither this theorem nor its fixed-point construction has been formalized in Lean.

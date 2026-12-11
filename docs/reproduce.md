@@ -67,3 +67,28 @@ python3 scripts/check_handoff.py
 This checks local Markdown file links and the source hashes behind the archived successful Lean runs. It does not retrieve external links or run Lean or a solver.
 
 For the six-player cyclic-pair matrix, pass `--source archive/CyclicPairCollisionMatrix.lean` to the same runner with the prebuilt project specified above. The theorem excludes every nonzero real input satisfying all six nonnegativity and complementarity inequalities. Its transitive axioms are `propext`, `Classical.choice` and `Quot.sound`. [Replay record](../archive/cyclic_pair_r0_replay.jsonl)
+
+## December 11 clock and guard results
+
+Replay the exact integer observer witness and the earlier eight- and ten-player benchmarks serially from a clone of this library.
+
+```sh
+cd archive
+python3 -B check_observer_witness.py
+python3 -B check_bounded_path_mesh.py
+python3 -B check_resonant_observer.py
+```
+
+The final recorded run capped each script at four CPU seconds and seven wall seconds. These scripts check finite data and particular rational corners. The paper proves the infinite-corner argument and the earlier ten-player ring result. [Benchmark and verification record](../archive/semialgebraic-continuation-counterexample.md#verification-and-reproduction)
+
+For Lean use the prebuilt FC checkout and toolchain described above. The frozen FC source revision is linked in [Target and sources](target-and-sources.md#frozen-lean-statement). From the root of this library, run the following sequentially.
+
+```sh
+FC_PROJECT=/absolute/path/to/prebuilt-project
+for file in TwoClockMarginalMinimum ObserverSwitchCorner ObserverSectionSeries GuardedNegativePart; do
+  python3 -B archive/replay_lean.py --project "$FC_PROJECT" \
+    --source "archive/$file.lean" --log "/tmp/fc7957-$file.jsonl" || break
+done
+```
+
+See the linked notes for the declarations, proof scope, axioms, and caps on the recorded runs. The archived JSONL records are digest-checked summaries of successful replays of the archived source. Use a fresh log path when comparing a new replay. [Marginal minimum](../archive/two-clock-marginal-minimum-lean-scope.md) · [Observer series and local corner identity](../archive/observer-section-series-verification.md) · [Guarded negative part](../archive/guarded-negative-part-lean-scope.md) · [Three-clock polynomial obstruction](../archive/irrational-clock-leaf-lean-scope.md)

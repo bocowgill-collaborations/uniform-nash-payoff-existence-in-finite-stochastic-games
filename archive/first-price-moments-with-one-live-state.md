@@ -1,0 +1,21 @@
+# What the first price moments can always establish with one live state
+
+Work in the full-game finite balance formulation, but use just the physical state indicators and the affine functions of the price at each state. Remove all price-cell partitions in this relaxation. Every finite game with **one live state** passes its free-payoff test at arbitrarily small cost. This includes arbitrary action menus, arbitrary permanent and running payoffs, and arbitrarily many players.
+
+To see this, if the live state is solved, take a cheap real finite tree and telescope. Otherwise use a local-Nash Martin prescription as in the [Martin survival alternative](martin-survival-source.md). For sufficiently small tolerance \(\eta\) its honest probability of reaching a permanent absorber tends to one with time. If there are no absorbers, the same alternative solves a live state directly. Along the finite tree to time \(T\), let \(D(h)\in[m(s_h)-\eta\mathbf1,m(s_h)]\) be the vector of its Martin values. Its prescribed independent action product is a Nash equilibrium in the stage game of \(D(h,a,z)\); its honest expectation dominates \(D(h)\). Give every successor of each internal instruction the price \(D(h,a,z)+\eta\mathbf 1\). This includes off-support tuples. Price the parent *of that instruction* at \(w_h=\mathbb E[D(h,A,S')\mid h]+\eta\mathbf1\). One-stage Nash gives all the unilateral inequalities exactly and the local charge is zero. All prices dominate the required physical floors and lie in the permitted box when the box has been given its strict payoff margin.
+
+For every terminal history use as its leaf price the incoming \(D+\eta\mathbf1\). True absorption then has charge at most \(n\eta\), and live timeout charge at most \(1+n\eta\). Let \(q\) be honest timeout at the cut. Weight every instruction and leaf by its honest reach. The ordinary state balances telescope exactly, and at each absorbing state the incoming price first moments exactly match the leaves. In the **only live state**, every discrepancy between a parent and its incoming price may be assigned to the single free root. The required root price is
+\[
+ \widehat w=D(h_0)+\eta\mathbf1+
+ \mathbb E\!\sum_{h\ \mathrm{internal,\ visited}}
+        \big(\mathbb E[D(\mathrm{child})\mid h]-D(h)\big)
+ = \mathbb E[D(\mathrm{leaf})+\eta\mathbf1].
+\]
+Each increment has nonnegative coordinates. In particular \(\widehat w\ge m(s_0)\); its upper bound follows from the last expression. This proves all affine balances with cost at most \(q+n\eta\). Choose \(\eta\downarrow0\) and \(T\) sufficiently large after each choice. The honest source need not be physically equilibrating. It is the physical alternative under *failure* of a uniform payoff that permits proving universal feasibility of the relaxed test.
+
+**First nonlinear obstruction.** Even if the Martin function equals \(m\) identically in a one-live-state example, this reassignment of the root need not balance the quadratic moments. For an unchanged stationary source with hazard \(h\in(0,1)\), let \(R\) be its conditional terminal mean and \(d=h(R-m)\). In the ideal zero-shift calculation using its finite-mean geometric lifetime, each live parent is \(m+d\) and each live successor is \(m\). Total visit mass is \(1/h\). The required root is \(R\). The live second-moment balance falls short by
+\[
+ RR^\mathsf T-\frac{(m+d)(m+d)^\mathsf T-(1-h)mm^\mathsf T}{h}
+ =(1-h)(R-m)(R-m)^\mathsf T .
+\]
+In the [two-player row game](martin-absorption-regret.md) the exact source has \(h=3/4\), \(m=(0,0)\), \(R=(2/3,0)\), and \(D=m\) is admissible. The row player's missing second moment is exactly \(1/9\). The game has a physical equilibrium using a different product. Thus the first-moment calculation rules out every globally affine free-payoff separator with one live state, while its specific choice of instructions already fails the next polynomial test in a solved two-player game. In several live states the accumulated discrepancies are tied to the states where they arise and cannot all be moved to the initial state by this argument. Separate local prices, products, or other sources are needed for the [full hierarchy](finite-price-balances-for-uniform-nash-existence.md).

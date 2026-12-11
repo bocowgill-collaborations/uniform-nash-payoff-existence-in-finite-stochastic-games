@@ -1,6 +1,6 @@
 # Contributing
 
-Start with the [exact target](docs/target-and-sources.md) and [research map](docs/research-map.md). Read the linked witness before revisiting a failed argument. The shortest path to a useful contribution is often to isolate the first unproved implication and give a proof or an explicit game that tests it.
+Start with the [current handoff](docs/current-campaign.md), [exact target](docs/target-and-sources.md), and [research map](docs/research-map.md). For public formalization releases, use the [Palomar playbook](docs/palomar-submissions.md). Read the linked witness before revisiting a failed argument. The shortest path to a useful contribution is often to isolate the first unproved implication and give a proof or an explicit game that tests it.
 
 For a new argument, record the following in a Markdown note and link it from the relevant route.
 

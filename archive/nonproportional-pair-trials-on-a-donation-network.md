@@ -1,0 +1,46 @@
+# Independent pair trials when receiving players value exits differently
+
+Consider an ordinary finite quitting game with one live state and pairs of owners. Fix a cyclic order in which to offer each pair one trial. Own solo receipts are normalized to zero. If $i$'s sibling quits alone, $i$ receives $-L_i<0$. If they both quit, $i$ receives $c_i\ge0$. The bounded live flows are arbitrary. For an owner $i$ outside a scheduled pair with members $a,b$, let $g_a,g_b\ge0$ be its singleton receipts and $B$ its pair receipt when it waits. These numbers are specific to the receiving individual. Write $J_a,J_b,J_{ab}$ for its receipts upon joining those coalitions. Coalitions that cannot arise even on a one-player deviation from the calendar have arbitrary receipts.
+
+Let $\bar i$ denote $i$'s sibling. Define the nonnegative individual matrix $T$ by $T_{ij}=g_{\bar i,j}/L_{\bar i}$ for $j$ outside $i$'s pair, and zero otherwise. Its rows refer to the other sibling because $i$'s odds determine the other sibling's incentive to wait. Put $\rho=\rho(T)$.
+
+* If $\rho<1$, a uniform Nash payoff exists for any collision table subject to the own-pair assumptions above. If $\rho=1$, a uniform payoff of zero at the live state exists. Neither conclusion requires the tests below.
+* Suppose $\rho>1$, $T$ is irreducible, and every proper principal submatrix has spectral radius at most one. The following three tests imply a uniform Nash payoff implemented by a periodic schedule with both members of every pair mixing strictly at their trial.
+
+1. At every off-pair trial and for every receiver, $B\le(\sqrt{g_a}+\sqrt{g_b})^2$.
+2. For each receiver order its other trials in the physical forward order immediately after its own. There is a pivot trial in this list. All trials before the pivot give only nonpositive receipts when the receiver waits; all trials after give only nonnegative receipts. The pivot can have either sign, including different signs on its three events. The pivot may vary by receiver, and the positions on either side may be empty.
+3. At each other trial the receiver has some $\lambda\in[0,1]$ such that $J_a\le\lambda g_a$, $J_b\le\lambda g_b$ and $J_{ab}\le\lambda B$. It may use a different $\lambda$ for each receiving owner and each scheduled pair.
+
+**Constructing actual continuation prices.** For odds $x\ge0$ use independent exercise probability $p_j=x_j/(1+x_j)$ for a scheduled actor. For $i$ compute the unconditional expected receipt $U_i(x)$ over all intervening trials after its own until just before its next trial. Give no further prize when none of them absorbs. Write $S_i(x)$ for their joint survival probability. Define $F_{\bar i}(x)=t$ from
+
+$$
+ (L_i+c_i)t-S_i(x)c_i\,t/(1+t)=[U_i(x)]_+ .
+$$
+
+The left side vanishes at zero, has derivative at least $L_i$, and tends to infinity. The update is continuous and uniformly bounded since $U_i$ is a subprobability-weighted mean of bounded prizes. At a positive fixed point the value after unanimous survival of $i$'s own trial is exactly $U_i+S_i c_i x_{\bar i}/(1+x_{\bar i})=(L_i+c_i)x_{\bar i}$. Cashing now and waiting both pay $c_i x_{\bar i}/(1+x_{\bar i})$ at that trial. These are prices on the whole actual cycle.
+
+Near zero, $F(x)=Tx+O(\|x\|^2)$ on the nonnegative orthant. Survival corrections and collisions are second order, the positive part does not change the nonnegative linear term, and the derivative of the left side at zero odds and survival one is $L_i$. Apply Brouwer to $F+\varepsilon\mathbf1$ in a common bounding box. Its fixed points cannot tend to zero as $\varepsilon\downarrow0$: multiplication by a strictly positive left Perron vector gives an expansion by a factor exceeding one near zero, plus the strictly positive added constant. A subsequence therefore yields a nonzero fixed point of $F$.
+
+**Why the fixed point is interior.** For one off trial the receiver's unnormalized wait receipt is
+
+$$
+D=\frac{g_a x_a+g_b x_b+B x_a x_b}{(1+x_a)(1+x_b)} .
+$$
+
+The first test implies $D\le g_a x_a+g_b x_b$, strictly whenever the right side is positive. After clearing denominators the difference is
+$$
+g_ax_a^2+g_bx_b^2+(g_a+g_b-B)x_ax_b+(g_ax_a+g_bx_b)x_ax_b .
+$$
+The first three terms are nonnegative by the geometric mean inequality and the stated cap. The last term, or the surviving positive square on an axis, gives strictness. The cap is sharp for this comparison on all odds: for a larger $B$ choose a ratio near the minimizer of $g_a x_a/x_b+g_b x_b/x_a$ and scale both odds to zero. This includes zero coefficients by a one-sided choice of ratio.
+
+At a fixed point and any positive coordinate $x_{\bar i}$, $U_i>0$ so at least one positive singleton coefficient has positive odds. A pair with both singleton coefficients zero cannot supply a positive double by the cap. Survival factors are at most one. Each nonpositive contribution to $U_i$ is bounded above by zero and each positive one by its linear bound. Hence $L_i x_{\bar i}\le U_i<\sum_{j}g_{ij}x_j$. On the positive support $K$ this gives $x_K<T_{KK}x_K$, and therefore $\rho(T_{KK})>1$ by iterating the strict inequality at its smallest coordinate ratio. The only possible such support is the whole actor set.
+
+**Physical incentives.** At every off trial the true waiting price is $D+sW'$, where $s>0$ is survival of that trial and $W'$ the next price. The price at the start of the off phases is strictly positive by the own exercise tie. Propagating forward through nonpositive receipts leaves subsequent prices nonnegative up to and including the pre-pivot price. Propagating backward from the nonnegative next own-trial value leaves all prices after the pivot nonnegative. Thus both $D+sW'$ and $W'$ are nonnegative everywhere, and waiting pays at least $\max(0,D)$. Test 3 bounds the expected immediate cash receipt by $\lambda D\le\max(0,D)$, since its solo receipt is zero.
+
+In fact the multiplier test is equivalent to this upper bound being valid for all product odds. The normalized triples proportional to $(x_a,x_b,x_ax_b)$ cover the whole open positive simplex: for target proportions $(u,v,w)$ take $x_a=w/v,x_b=w/u$. By closure it suffices to check all nonnegative weights. Separating the vector of join receipts from the closed convex set $\{\lambda(g_a,g_b,B):0\le\lambda\le1\}-\mathbb R_+^3$ gives exactly the violating nonnegative weights when no multiplier exists.
+
+Every unilateral deviation faces a strictly positive rival hazard at every trial, so honest prices are the actual infinite-horizon terminal receipts. Iterating the stage comparisons gives the terminal Nash inequalities against all behavioral deviations. Uniformly bounded expected termination times give a common $O(1/N)$ terminal-to-average error. Absorbing initial states always earn their fixed rewards. This proves the supercritical assertion.
+
+**Other radii.** For the physical singleton matrix $A$, $Aq\ge0$ iff $q\le Tq$ with the sibling row order above. At $\rho<1$ no nonzero $q\ge0$ has this property, for example by iterating and using $T^k\to0$. Thus small stationary discounted hazards in the artificial game with live flow $-1$ contradict the usual feasible-lottery extraction. A positive limiting hazard supplies an actual terminal equilibrium; a solitary positive volunteer is impossible because its sibling gets $-L_i$ by waiting against it, and nonnegative expected receipt by immediate exercise. This is the [negative-flow argument](heterogeneous-scheduled-pairs-with-negative-collisions.md), independent of proportional outsider utilities. At $\rho=1$ take a nonnegative unit-mass right Perron vector $q$, so $Aq=0$. At least two actors have positive mass since $T$ has zero diagonal. Small independent stationary hazards $\delta q$ give each actor conditional rival-exit receipt $O(\delta)$ when waiting and immediate cash receipt $O(\delta)$, by the zero row comparison and bounded collisions. The stationary one-player Bellman comparison and a rival geometric bound yield $O(\delta)+O(1/(N\delta))$ regret. First choose $\delta$, then the common horizon threshold.
+
+**Examples and remaining restriction.** With $k\ge3$ groups arranged in the descending cyclic schedule, let $L_i=1$ and let both successor-group members give $i$ the same $g$ on solo exercise, with other outsider singletons zero. A principal restriction with $n_j\in\{1,2\}$ surviving actors in each role has spectral radius $g(\prod_j n_j)^{1/k}$; a missing role makes it nilpotent. Thus $1/2<g<2^{-(k-1)/k}$ yields a supercritical whole and subcritical proper supports. Within this open spectral region the positive singleton receipts to either sibling can be perturbed independently to destroy proportionality. The donor acts last before the receiver returns to its own trial, so earlier double exits may pay it arbitrarily negative amounts. Positive sibling bonuses $c_i$ and positive off-turn joining receipts can be present. The earlier [proportional-price theorem](heterogeneous-scheduled-pairs-with-negative-collisions.md) needs no upper bound on the donor's double prize or any condition on proper principal radii; it uses the common sign of the two sibling updates instead. In the unrestricted four-player partner table one sibling benefits from the same opposing singleton that harms the other. The nonnegative transfer matrix here does not cover that case.
