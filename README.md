@@ -32,3 +32,7 @@ The current route uses [exact matching of continuation prices](archive/uniform-e
 - **Minimum timeout.** In the original stochastic game, the structural reduction gives a closed live component at a positive minimum. A first exit for timeout one and a fixed reduction with vanishing regret for heterogeneous interior timeout remain open. [Proof tree](archive/proof-tree.md) · [What was tried](docs/timeout-route.md)
 
 The [archive](archive/) preserves the mathematical record across the campaigns. Its dated notes include provisional claims, superseded plans, and counterexamples to intermediate steps. Use the guides above for current status. See [Contributing](CONTRIBUTING.md) for how to record a result so another collaborator can verify it and continue.
+
+## License
+
+The original research notes, proofs, Lean code, and supporting scripts in this repository are licensed under the [Apache License, Version 2.0](LICENSE). Third-party material retains its own license and attribution.
