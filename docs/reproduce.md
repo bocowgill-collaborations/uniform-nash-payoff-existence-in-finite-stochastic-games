@@ -35,6 +35,8 @@ Archive replay records preserve the successful run's source hash, dependencies, 
 
 ## Finite mathematical checks
 
+For the active FC #7960 campaign, the [five-player replays](../verification/fc7960/README.md#exact-false-returns-in-first-exit-relaxations) use standard-library Python to verify the rational first-exit witnesses and the sampled-clock deviation. The [current handoff](current-campaign.md#next-test) records the finite graph test that remains open.
+
 The archive includes the original tables and bounded drivers for selected computations. For example, the [oriented period-three proof](../archive/oriented-period-three.md) describes the input and interpretation for this exact arithmetic check.
 
 ```sh

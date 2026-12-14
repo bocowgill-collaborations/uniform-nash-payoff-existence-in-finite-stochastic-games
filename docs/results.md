@@ -6,6 +6,10 @@ Yannik Ole Schiffner's proof answers Formal Conjectures #7957 in the affirmative
 
 The expected-liminf branch of #7958 is a direct paper corollary. The [December 14 findings](december-14-findings.md) give the argument and track the remaining refinements. The four registered campaign derivations below are separate results. The other results have paper proofs, with the scope of Lean checks indicated separately.
 
+## Unrestricted FC #7960
+
+The full conjecture and the strict five-player benchmark remain open. Paper proofs establish the exact all-history target for signed ordinary binary quitting games with at most four players and for the original five-player game with zero fifth-only core receipt. For the strict positive-receipt game, a paper theorem characterizes existence by an infinite path in a nested limit of finite clock-order relations. The rational replays verify false returns in first-exit relaxations, including one that passes 25 exact opening comparisons but violates a necessary chronological triple-mass bound. [Current handoff](current-campaign.md#five-player-benchmark) · [Clock-order proof](uniform-subgame-perfection-clock-orders.md) · [Exact computations and scope](../verification/fc7960/README.md)
+
 ## Registered formalizations
 
 Each release links to the immutable GitHub tree used for the registry entry. All four releases pin Lean 4.35.0 and Mathlib commit `56a005855ea17e0b0958f73ec801ae140b0a1679`. The proofs of the advertised declarations depend transitively on `propext`, `Classical.choice`, and `Quot.sound`. To replay, check out the linked snapshot and follow its README. The standalone Challenge specifies the comparison, and the Solution supplies the proof. OpenAI Codex helped formalize these results in Lean.
