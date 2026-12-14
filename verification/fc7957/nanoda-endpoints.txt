@@ -1,0 +1,75 @@
+theorem UE.main : UE.Game.Target := _
+
+theorem UE.Game.uniform_equilibrium :
+  forall {I S : Type 0} [inst._@.UniformEquilibrium.Existence.1745443062._hygCtx._hyg.4 : Fintype I]
+    [inst._@.UniformEquilibrium.Existence.1745443062._hygCtx._hyg.7 : DecidableEq I]
+    [inst._@.UniformEquilibrium.Existence.1745443062._hygCtx._hyg.10 : Fintype S] {A : S → I → Type 0}
+    [inst._@.UniformEquilibrium.Existence.1745443062._hygCtx._hyg.18 : (forall (s : S) (i : I), Fintype (A s i))]
+    (G : UE.Game A) {R : Real}
+    [inst._@.UniformEquilibrium.Existence.1745443062._hygCtx._hyg.34 : (forall (t : S) (i : I), Nonempty (A t i))],
+  (forall (s : S) (a : UE.Joint A s) (i : I), LE.le (abs (UE.Game.reward G s a i)) R) → Exists
+    (fun (v : S → I → Real) =>
+    And (forall (s : S) (i : I), LE.le (abs (v s i)) R)
+      (forall (ε : Real),
+      LT.lt (OfNat.ofNat 0) ε → Exists
+        (fun (σ : UE.Profile A) =>
+        Exists
+          (fun (N : Nat) =>
+          Exists
+            (fun (q₀ : Real) =>
+            And (LT.lt (OfNat.ofNat 0) N)
+              (And (LT.lt (OfNat.ofNat 0) q₀)
+                (And (LT.lt q₀ (OfNat.ofNat 1))
+                  (forall (s : S),
+                  And
+                    (forall (n : Nat),
+                    GE.ge n N → (forall (i : I),
+                    And (LE.le (abs (HSub.hSub (UE.avg (UE.Game.stream G s σ i) n) (v s i))) ε)
+                      (forall (τ : UE.Strategy A i),
+                      LE.le (UE.avg (UE.Game.stream G s (Function.update σ i τ) i) n)
+                        (HAdd.hAdd (UE.avg (UE.Game.stream G s σ i) n) ε))))
+                    (forall (q : Real),
+                    LT.lt (OfNat.ofNat 0) q → LE.le q q₀ → (forall (i : I),
+                    And (LE.le (abs (HSub.hSub (UE.disc (UE.Game.stream G s σ i) q) (v s i))) ε)
+                      (forall (τ : UE.Strategy A i),
+                      LE.le (UE.disc (UE.Game.stream G s (Function.update σ i τ) i) q)
+                        (HAdd.hAdd (UE.disc (UE.Game.stream G s σ i) q) ε)))))))))))) :=
+  _
+
+theorem Paper.uniform :
+  forall {I S : Type 0} [inst._@.Statement.4058031289._hygCtx._hyg.4 : Fintype I]
+    [inst._@.Statement.4058031289._hygCtx._hyg.7 : DecidableEq I]
+    [inst._@.Statement.4058031289._hygCtx._hyg.10 : Fintype S] {A : S → I → Type 0}
+    [inst._@.Statement.4058031289._hygCtx._hyg.18 : (forall (s : S) (i : I), Fintype (A s i))]
+    (P : (forall (s : S), Paper.Move A s → S → Real)) (r : (forall (s : S), Paper.Move A s → I → Real))
+    [inst._@.Statement.4058031289._hygCtx._hyg.53 : (forall (t : S) (i : I), Nonempty (A t i))],
+  (forall (s : S) (a : Paper.Move A s) (t : S), LE.le (OfNat.ofNat 0) (P s a t)) → (forall (s : S)
+      (a : Paper.Move A s),
+    Eq (Finset.sum Finset.univ (fun (t : S) => P s a t)) (OfNat.ofNat 1)) →
+  (forall (s : S) (a : Paper.Move A s) (i : I), LE.le (abs (r s a i)) (OfNat.ofNat 1)) → Paper.Statement P r :=
+  _
+
+theorem StochasticUniformEquilibrium.uniform_equilibrium :
+  forall (I S : Type 0) [inst._@.Bridge.1745443062._hygCtx._hyg.20 : Fintype I]
+    [inst._@.Bridge.1745443062._hygCtx._hyg.23 : Nonempty I] [inst._@.Bridge.1745443062._hygCtx._hyg.26 : Fintype S]
+    [inst._@.Bridge.1745443062._hygCtx._hyg.29 : Nonempty S] (G : StochasticGame.Game I S),
+  StochasticGame.Game.HasUniformPayoffs G
+    (fun (x._@.Bridge.1745443062._hygCtx._hyg.40 : Real)
+      (x._@.Bridge.1745443062._hygCtx._hyg.42 : StochasticGame.Game.Profile G) =>
+    True) :=
+  _
+
+theorem FC7957Replay.joint_uniform_equilibrium (I S : Type 0) :
+  forall [inst._@.Bridge.368579867._hygCtx._hyg.20 : Fintype I] [inst._@.Bridge.368579867._hygCtx._hyg.23 : Nonempty I]
+    [inst._@.Bridge.368579867._hygCtx._hyg.26 : Fintype S] [inst._@.Bridge.368579867._hygCtx._hyg.29 : Nonempty S]
+    (G : StochasticGame.Game I S),
+  StochasticGame.Game.HasJointUniformPayoffs G
+    (fun (x._@.Bridge.368579867._hygCtx._hyg.40 : StochasticGame.Game.Profile G) => True) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

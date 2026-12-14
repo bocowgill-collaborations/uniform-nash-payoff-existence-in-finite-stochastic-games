@@ -1,5 +1,9 @@
 # Reproduction
 
+## Independent replay of Schiffner's #7957 proof
+
+The [replay record](../verification/fc7957/README.md) has the pinned source versions, serial build commands, Lean payoff bridge, verbatim FC check and Nanoda logs. This replay uses Lean 4.37.0-rc2 and its pinned Mathlib. The four Palomar releases and the archived component checks below use their own environments.
+
 ## Registered theorems
 
 Start from the four immutable [release snapshots](results.md#registered-formalizations). Each is a separate Lean project with its own `lean-toolchain`, `lake-manifest.json`, build instructions and comparator. Builds of the registered packages may require Mathlib caches or other dependencies specified there. The private handoff refers to those releases for the full statements, proof sources and dependencies.

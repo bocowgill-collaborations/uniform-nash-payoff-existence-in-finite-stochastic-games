@@ -1,0 +1,803 @@
+Lean (version 4.37.0-rc2, arm64-apple-darwin24.6.0, commit 97c12b4b3a30da846df0acb6ea9bedffa21428ea, Release)
+Found 246 source modules for UniformEquilibrium.lean
+1/246 QuittingGames/Basic.lean
+2/246 QuittingGames/Brouwer/Approx.lean
+3/246 QuittingGames/Brouwer/Core.lean
+4/246 UniformEquilibrium/BasicImports.lean
+5/246 UniformEquilibrium/AnalyticImports.lean
+6/246 UniformEquilibrium/IndexHeinz.lean
+7/246 UniformEquilibrium/MorseGeneric.lean
+8/246 QuittingGames/Brouwer/Deg.lean
+'UE.abel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.disc_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+9/246 UniformEquilibrium/Abel.lean
+'UE.ExitRatio.uniform_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.ExitRatio.conditional_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+10/246 UniformEquilibrium/ExitRatio.lean
+'UE.Game.stream_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+11/246 UniformEquilibrium/Game.lean
+'UE.Switching.Data.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+12/246 UniformEquilibrium/Switching.lean
+'UE.Witness.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Witness.mixtures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Witness.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+13/246 UniformEquilibrium/UniformWitness.lean
+14/246 UniformEquilibrium/VariationAlgebra.lean
+15/246 UniformEquilibrium/MorseFace.lean
+16/246 UniformEquilibrium/IndexDegree.lean
+'UE.RareGroups.strict_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+17/246 UniformEquilibrium/RareGroups.lean
+'UE.Correction.Kernel.conditional_ic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Correction.Kernel.mean_ic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Correction.Kernel.target_ic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Correction.Kernel.stay_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Correction.Kernel.uniform_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Correction.Kernel.second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Correction.Kernel.variance_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Correction.energy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Correction.directional_of_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Correction.directional' depends on axioms: [propext, Classical.choice, Quot.sound]
+18/246 UniformEquilibrium/Correction.lean
+'UE.Detection.Tree.prescribed_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Detection.Tree.score_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Detection.Tree.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Detection.Tree.identification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Detection.Tree.exists_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Detection.Tree.continuation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Detection.reveal_productLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Detection.Tree.block_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Detection.Tree.block_expect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Detection.Tree.stage_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+19/246 UniformEquilibrium/Detection.lean
+'UE.Discounted.disintegrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Discounted.mixed_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+20/246 UniformEquilibrium/DiscountedProduct.lean
+'UE.Game.uniform_iff_statewise' depends on axioms: [propext, Classical.choice, Quot.sound]
+21/246 UniformEquilibrium/Reduction.lean
+'UE.Switching.System.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Switching.Row.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+22/246 UniformEquilibrium/RestrictedRows.lean
+23/246 UniformEquilibrium/VariationCrossings.lean
+24/246 UniformEquilibrium/VariationMotion.lean
+'UE.Morse.exists_generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.Generic.finite_heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.Generic.normal_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+25/246 UniformEquilibrium/Morse.lean
+'UE.Index.product_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+26/246 UniformEquilibrium/IndexBlocks.lean
+'UE.RareGroups.product_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+27/246 UniformEquilibrium/ProductLoss.lean
+'UE.Discounted.value_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Discounted.value_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Discounted.continuousAt_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Discounted.row_of_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Discounted.exists_limit_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+28/246 UniformEquilibrium/Discounted.lean
+'UE.Index.eqSet_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+29/246 UniformEquilibrium/IndexScore.lean
+'UE.Game.onePlan' depends on axioms: [propext, Classical.choice, Quot.sound]
+30/246 UniformEquilibrium/OnePlan.lean
+'UE.Witness.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Witness.omitted_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+31/246 UniformEquilibrium/Gluing.lean
+'UE.Morse.Generic.finite_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.part_minimum_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+32/246 UniformEquilibrium/MorseComponents.lean
+'UE.Index.integral_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Index.product_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Index.product_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+33/246 UniformEquilibrium/IndexProduct.lean
+'UE.Isolation.Model.neighborhood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Isolation.Model.isolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+34/246 UniformEquilibrium/Isolation.lean
+'UE.Discounted.Schedule.F_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+35/246 UniformEquilibrium/DiscountedTracker.lean
+'UE.Discounted.value_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Discounted.value_boundedVariation' depends on axioms: [propext, Classical.choice, Quot.sound]
+36/246 UniformEquilibrium/Variation.lean
+'UE.Index.nash_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Index.continuous_nash' depends on axioms: [propext, Classical.choice, Quot.sound]
+37/246 UniformEquilibrium/IndexProjection.lean
+38/246 UniformEquilibrium/TopRobust.lean
+'UE.Game.articleTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+39/246 UniformEquilibrium/ArticleTarget.lean
+40/246 UniformEquilibrium/Continuation.lean
+'UE.Morse.nonstationary_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.negative_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+41/246 UniformEquilibrium/MorseDescent.lean
+42/246 UniformEquilibrium/IndexAmbient.lean
+43/246 UniformEquilibrium/Cap.lean
+'UE.Morse.Generic.birth_or_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+44/246 UniformEquilibrium/MorseStationary.lean
+'UE.Index.ind_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Index.ind_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Index.ind_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+45/246 UniformEquilibrium/Index.lean
+'UE.Discounted.Control.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Discounted.Slow.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Discounted.cap_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+46/246 UniformEquilibrium/DiscountedUniform.lean
+'UE.Game.Occupation.Plan.cost_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Occupation.Plan.policy_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+47/246 UniformEquilibrium/Occupation.lean
+'UE.Game.stage_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+48/246 UniformEquilibrium/StageTree.lean
+'UE.Morse.Generic.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.Generic.finite_through' depends on axioms: [propext, Classical.choice, Quot.sound]
+49/246 UniformEquilibrium/MorseLevels.lean
+'UE.Index.rectangle_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+50/246 UniformEquilibrium/IndexRectangle.lean
+'UE.Index.robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+51/246 UniformEquilibrium/IndexRobust.lean
+'UE.Discounted.Arc.sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Discounted.punishment_of_bv' depends on axioms: [propext, Classical.choice, Quot.sound]
+52/246 UniformEquilibrium/DiscountedVariation.lean
+'UE.Game.Occupation.Plan.honest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Occupation.Plan.deviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Occupation.Plan.anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.occupation_statewise' depends on axioms: [propext, Classical.choice, Quot.sound]
+53/246 UniformEquilibrium/OccupationPayoff.lean
+54/246 UniformEquilibrium/Offer.lean
+'UE.Morse.Generic.through_continuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.Generic.regular_continuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.upper_part_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+55/246 UniformEquilibrium/MorseContinuation.lean
+'UE.Discounted.Slow.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+56/246 UniformEquilibrium/DiscountedEvaluations.lean
+'UE.Game.Occupation.Menu.uniform_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+57/246 UniformEquilibrium/OccupationMenu.lean
+'UE.Game.offer_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+58/246 UniformEquilibrium/OfferJoin.lean
+'UE.Morse.upper_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.Generic.normal_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+59/246 UniformEquilibrium/MorseLimits.lean
+'UE.Discounted.punishment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Discounted.punishment_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+60/246 UniformEquilibrium/VariationPunishment.lean
+'UE.Game.Occupation.Menu.schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+61/246 UniformEquilibrium/OccupationSchedule.lean
+/private/tmp/fc7957-lean-replay.lybsxB/uniform-equilibrium-supplement/lean/UniformEquilibrium/Cost.lean:87:0: warning: automatically included section variable(s) unused in theorem `UE.Game.err_mono`:
+  [DecidableEq I]
+  [(s : S) → (i : I) → Fintype (A s i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [(s : S) → (i : I) → Fintype (A s i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'UE.Game.cost_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.cost_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+62/246 UniformEquilibrium/Cost.lean
+'UE.Morse.contact_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.Minima.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.Generic.floor_reached' depends on axioms: [propext, Classical.choice, Quot.sound]
+63/246 UniformEquilibrium/MorseContact.lean
+'UE.Game.Occupation.Menu.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Occupation.menu_statewise' depends on axioms: [propext, Classical.choice, Quot.sound]
+64/246 UniformEquilibrium/OccupationCycle.lean
+'UE.Game.Feasible.shifted_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+65/246 UniformEquilibrium/CostRecursion.lean
+'UE.Morse.Stationary.seed_le_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.Facing.weights_le_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.Facing.nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.facing_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.incoming_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+66/246 UniformEquilibrium/MorseWeights.lean
+'UE.Game.Occupation.SafeOccupation.implementation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Occupation.SafeEdge.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Occupation.SafeOccupation.menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Occupation.SafeOccupation.statewise' depends on axioms: [propext, Classical.choice, Quot.sound]
+67/246 UniformEquilibrium/OccupationSafe.lean
+68/246 UniformEquilibrium/Quadratic.lean
+'UE.Game.smooth_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+69/246 UniformEquilibrium/SmoothedCost.lean
+'UE.Morse.Approaches.minima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.Generic.approaches_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.Approaches.contact_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+70/246 UniformEquilibrium/MorseApproach.lean
+'UE.Game.Top.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+71/246 UniformEquilibrium/TopLimit.lean
+'UE.Game.potentials' depends on axioms: [propext, Classical.choice, Quot.sound]
+72/246 UniformEquilibrium/Potential.lean
+'UE.Morse.Generic.floor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.Generic.minima_floor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.Generic.floor_shared_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+73/246 UniformEquilibrium/MorseFloors.lean
+'UE.Game.Top.visits_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+74/246 UniformEquilibrium/TopFlow.lean
+'UE.Game.foundation' depends on axioms: [propext, Classical.choice, Quot.sound]
+75/246 UniformEquilibrium/Foundation.lean
+'UE.Game.Top.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+76/246 UniformEquilibrium/TopBias.lean
+'UE.Game.Data.Inputs.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+77/246 UniformEquilibrium/Ordinary.lean
+'UE.Game.Top.Rows.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Top.Rows.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+78/246 UniformEquilibrium/TopRows.lean
+'UE.Game.Potential.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+79/246 UniformEquilibrium/Heights.lean
+'UE.Game.Top.Rows.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+80/246 UniformEquilibrium/TopAggregate.lean
+'UE.Game.Top.Family.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+81/246 UniformEquilibrium/TopBottom.lean
+'UE.Game.Potential.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+82/246 UniformEquilibrium/Common.lean
+'UE.Index.ind_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Index.pull_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Index.pull_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+83/246 UniformEquilibrium/IndexSaddleLocal.lean
+'UE.Game.Top.Rows.occupation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Top.Rows.statewise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Top.Rows.implementation' depends on axioms: [propext, Classical.choice, Quot.sound]
+84/246 UniformEquilibrium/TopOccupation.lean
+'UE.Game.Top.Tests.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Top.Tests.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Top.Tests.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+85/246 UniformEquilibrium/TopTests.lean
+86/246 UniformEquilibrium/ExitKernel.lean
+'UE.Game.landscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+87/246 UniformEquilibrium/Landscape.lean
+'UE.Game.Top.Family.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+88/246 UniformEquilibrium/TopValues.lean
+'UE.Game.Top.tilt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+89/246 UniformEquilibrium/TopTilt.lean
+'UE.Game.Rare.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+90/246 UniformEquilibrium/ExitLabels.lean
+'UE.Game.Data.Tuple.N_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.allocation_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+91/246 UniformEquilibrium/Allocation.lean
+92/246 UniformEquilibrium/LocalTaylor.lean
+'UE.Game.Top.Family.bottom_occupation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Top.Family.bottom_implementation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Top.Family.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+93/246 UniformEquilibrium/TopIndex.lean
+'UE.Game.Guardian.Row.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+94/246 UniformEquilibrium/TopGuardian.lean
+'UE.Game.Data.Tuple.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Data.Tuple.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Data.eventually_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+95/246 UniformEquilibrium/AllocationLevels.lean
+'UE.Game.Rare.potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+96/246 UniformEquilibrium/ExitTaylor.lean
+'UE.Game.Guardian.hybrid_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+97/246 UniformEquilibrium/TopGuardianPlay.lean
+'UE.Game.Potential.direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+98/246 UniformEquilibrium/Direction.lean
+'UE.Game.Guardian.Frame.protective' depends on axioms: [propext, Classical.choice, Quot.sound]
+99/246 UniformEquilibrium/TopGuardianGame.lean
+'UE.Game.MinimalExit.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+100/246 UniformEquilibrium/Coalition.lean
+'UE.Game.Guardian.controller_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+101/246 UniformEquilibrium/TopGuardianController.lean
+'UE.Game.Guardian.Row.selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+102/246 UniformEquilibrium/TopGuardianResidual.lean
+'UE.Game.MinimalExit.departure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.MinimalExit.direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.MinimalExit.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+103/246 UniformEquilibrium/MinimalExit.lean
+'UE.Game.Top.minimal_coalition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Top.minimal_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Top.Tests.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+104/246 UniformEquilibrium/TopCoalition.lean
+'UE.Game.Guardian.noncontroller_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+105/246 UniformEquilibrium/TopGuardianOther.lean
+'UE.Game.Guardian.prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Guardian.Edge.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+106/246 UniformEquilibrium/TopGuardianDiscount.lean
+'UE.Game.Region.freeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+107/246 UniformEquilibrium/NoLottery.lean
+'UE.Game.Top.Tests.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Top.Tests.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+108/246 UniformEquilibrium/TopCertificate.lean
+'UE.Game.Guardian.statewise' depends on axioms: [propext, Classical.choice, Quot.sound]
+109/246 UniformEquilibrium/TopGuardianOccupation.lean
+'UE.Game.Region.one_controller' depends on axioms: [propext, Classical.choice, Quot.sound]
+110/246 UniformEquilibrium/Determinism.lean
+/private/tmp/fc7957-lean-replay.lybsxB/uniform-equilibrium-supplement/lean/UniformEquilibrium/Pending.lean:33:36: warning: The syntax is now `structure S : Type extends P` rather than `structure S extends P : Type`
+
+Note: The purpose of this change is to accommodate `structure S extends toP : P` syntax for naming parent projections.
+'UE.Game.Block.shared_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+111/246 UniformEquilibrium/Pending.lean
+'UE.Game.Pending.transient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.part_interior_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+112/246 UniformEquilibrium/AllocationTransient.lean
+'UE.Game.Block.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+113/246 UniformEquilibrium/BlockExit.lean
+'UE.Game.Block.branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Block.representatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+114/246 UniformEquilibrium/Branch.lean
+/private/tmp/fc7957-lean-replay.lybsxB/uniform-equilibrium-supplement/lean/UniformEquilibrium/AllocationPieces.lean:96:0: warning: automatically included section variable(s) unused in theorem `UE.Game.Piece.strict`:
+  [∀ (s : S) (i : I), Nonempty (A s i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [∀ (s : S) (i : I), Nonempty (A s i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'UE.Game.Piece.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Piece.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Piece.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+115/246 UniformEquilibrium/AllocationPieces.lean
+116/246 UniformEquilibrium/NestedBasic.lean
+'UE.Game.Block.stay_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+117/246 UniformEquilibrium/SafeActions.lean
+'UE.Morse.Poles.separate_minima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.Minima.approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.part_interior_decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+118/246 UniformEquilibrium/BranchMinima.lean
+/private/tmp/fc7957-lean-replay.lybsxB/uniform-equilibrium-supplement/lean/UniformEquilibrium/AllocationGroups.lean:28:0: warning: automatically included section variable(s) unused in theorem `UE.Game.confines.eventually`:
+  [∀ (s : S) (i : I), Nonempty (A s i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [∀ (s : S) (i : I), Nonempty (A s i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'UE.Game.groups_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+119/246 UniformEquilibrium/AllocationGroups.lean
+'UE.Game.Nested.bottom_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+120/246 UniformEquilibrium/NestedRatio.lean
+'UE.Game.Nested.uniform_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+121/246 UniformEquilibrium/NestedSeed.lean
+'UE.Game.Block.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+122/246 UniformEquilibrium/BranchExcludes.lean
+'UE.Game.Block.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+123/246 UniformEquilibrium/SaddleExclusion.lean
+'UE.Game.Region.agree_on_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Region.upper_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Landscape.upper_floors' depends on axioms: [propext, Classical.choice, Quot.sound]
+124/246 UniformEquilibrium/BranchShared.lean
+125/246 UniformEquilibrium/NestedAccount.lean
+/private/tmp/fc7957-lean-replay.lybsxB/uniform-equilibrium-supplement/lean/UniformEquilibrium/Corners.lean:42:26: warning: `Finset.nonempty_iff_ne_empty` has been deprecated: Use `Finset.ne_empty_iff_nonempty` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Type u_1} {s : Finset α}, s ≠ ∅ ↔ s.Nonempty
+instead of
+  ∀ {α : Type u_1} {s : Finset α}, s.Nonempty ↔ s ≠ ∅
+'UE.Game.Block.corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+126/246 UniformEquilibrium/Corners.lean
+'UE.Game.Potential.direction_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.SharedContact.exit_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+127/246 UniformEquilibrium/BranchDirection.lean
+'UE.Game.weakComm_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.strongComm_or_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.WeakComm.subset_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+128/246 UniformEquilibrium/BranchGraph.lean
+'UE.Morse.move_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+129/246 UniformEquilibrium/BranchMotion.lean
+'UE.Game.Regular.indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Regular.closure_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+130/246 UniformEquilibrium/BranchRegular.lean
+'UE.Game.Region.upper_shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Landscape.upper_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+131/246 UniformEquilibrium/BranchUpper.lean
+/private/tmp/fc7957-lean-replay.lybsxB/uniform-equilibrium-supplement/lean/UniformEquilibrium/NestedDebit.lean:90:18: warning: Variable name `hg` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hg
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'UE.Game.Nested.Account.Valid.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+132/246 UniformEquilibrium/NestedDebit.lean
+'UE.Game.Nested.Account.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+133/246 UniformEquilibrium/NestedStart.lean
+134/246 UniformEquilibrium/RectangleData.lean
+'UE.Game.SharedContact.owner_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.SharedContact.seed_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.SharedContact.seed_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+135/246 UniformEquilibrium/BranchRows.lean
+'UE.Game.Regular.uniform_floors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Regular.strict_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Regular.common_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Regular.common_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+136/246 UniformEquilibrium/BranchFloors.lean
+'UE.Game.Nested.Device.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+137/246 UniformEquilibrium/NestedDevice.lean
+/private/tmp/fc7957-lean-replay.lybsxB/uniform-equilibrium-supplement/lean/UniformEquilibrium/AllocationBinary.lean:20:0: warning: automatically included section variable(s) unused in theorem `UE.Game.Block.Rect.confined`:
+  [∀ (s : S) (i : I), Nonempty (A s i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [∀ (s : S) (i : I), Nonempty (A s i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/fc7957-lean-replay.lybsxB/uniform-equilibrium-supplement/lean/UniformEquilibrium/AllocationBinary.lean:27:0: warning: automatically included section variable(s) unused in theorem `UE.Game.Block.Family.strict`:
+  [∀ (s : S) (i : I), Nonempty (A s i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [∀ (s : S) (i : I), Nonempty (A s i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'UE.Game.Block.Family.allocated' depends on axioms: [propext, Classical.choice, Quot.sound]
+138/246 UniformEquilibrium/AllocationBinary.lean
+/private/tmp/fc7957-lean-replay.lybsxB/uniform-equilibrium-supplement/lean/UniformEquilibrium/FillRectangle.lean:119:36: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+'UE.Game.Block.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+139/246 UniformEquilibrium/FillRectangle.lean
+'UE.Game.SharedContact.seed_gap_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.SharedContact.owner_moving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.SharedContact.seed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Block.seed_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+140/246 UniformEquilibrium/BranchGap.lean
+'UE.Game.Regular.ascent' depends on axioms: [propext, Classical.choice, Quot.sound]
+141/246 UniformEquilibrium/BranchAscent.lean
+/private/tmp/fc7957-lean-replay.lybsxB/uniform-equilibrium-supplement/lean/UniformEquilibrium/NestedContinuous.lean:49:0: warning: automatically included section variable(s) unused in theorem `UE.Game.Nested.Device.varies_const`:
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/private/tmp/fc7957-lean-replay.lybsxB/uniform-equilibrium-supplement/lean/UniformEquilibrium/NestedContinuous.lean:56:0: warning: automatically included section variable(s) unused in theorem `UE.Game.Nested.Device.Varies.comp`:
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'UE.Game.Nested.Device.Varies.score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.Device.Varies.corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+142/246 UniformEquilibrium/NestedContinuous.lean
+'UE.Game.Block.Rect.output' depends on axioms: [propext, Classical.choice, Quot.sound]
+143/246 UniformEquilibrium/AllocationRows.lean
+'UE.Game.Block.rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+144/246 UniformEquilibrium/Rectangles.lean
+'UE.Game.SharedContact.joint_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.SharedContact.seed_owner_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+145/246 UniformEquilibrium/BranchSeed.lean
+'UE.Game.Regular.ascent_with_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+146/246 UniformEquilibrium/BranchCuts.lean
+'UE.Game.Nested.Device.Sound.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+147/246 UniformEquilibrium/NestedSound.lean
+'UE.Game.Block.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Block.Family.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Block.paint_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+148/246 UniformEquilibrium/AllocationSwitch.lean
+'UE.Game.Guardian.Contact.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Guardian.Contact.protect' depends on axioms: [propext, Classical.choice, Quot.sound]
+149/246 UniformEquilibrium/TopGuardianCut.lean
+'UE.Game.Nested.Device.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.Device.Sound.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+150/246 UniformEquilibrium/NestedBounds.lean
+'UE.Game.Block.forks' depends on axioms: [propext, Classical.choice, Quot.sound]
+151/246 UniformEquilibrium/AllocationFork.lean
+'UE.Game.Guardian.Layer.prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+152/246 UniformEquilibrium/TopGuardianPrune.lean
+'UE.Game.Nested.Device.Sound.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+153/246 UniformEquilibrium/NestedIsolation.lean
+'UE.Game.Phase.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Event.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+154/246 UniformEquilibrium/AllocationPhase.lean
+'UE.Game.Guardian.Layer.region' depends on axioms: [propext, Classical.choice, Quot.sound]
+155/246 UniformEquilibrium/TopGuardianCommon.lean
+/private/tmp/fc7957-lean-replay.lybsxB/uniform-equilibrium-supplement/lean/UniformEquilibrium/NestedIndex.lean:37:0: warning: automatically included section variable(s) unused in theorem `UE.Game.Nested.Device.Tracks.scores`:
+  [∀ (s : S) (i : I), Nonempty (A s i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [∀ (s : S) (i : I), Nonempty (A s i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'UE.Game.Nested.Device.Tracks.constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.Device.Sound.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+156/246 UniformEquilibrium/NestedIndex.lean
+'UE.Game.Phase.Step.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Phase.transient' depends on axioms: [propext, Classical.choice, Quot.sound]
+157/246 UniformEquilibrium/AllocationStep.lean
+'UE.Game.Guardian.Certificate.region' depends on axioms: [propext, Classical.choice, Quot.sound]
+158/246 UniformEquilibrium/TopGuardianCertificate.lean
+'UE.Game.Nested.Device.Sound.joint_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.Device.Sound.single_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+159/246 UniformEquilibrium/NestedForced.lean
+'UE.Game.Phase.Switch.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Phase.Switch.freeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+160/246 UniformEquilibrium/AllocationPlan.lean
+'UE.Game.Saddle.Wall.confined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Saddle.Wall.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+161/246 UniformEquilibrium/IndexSaddleEstimate.lean
+'UE.Game.Guardian.Certificate.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+162/246 UniformEquilibrium/TopGuardianExclusion.lean
+'UE.Game.Guardian.Certificate.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Guardian.Fixed.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+163/246 UniformEquilibrium/TopGuardianUniform.lean
+'UE.Game.Guardian.Allowed.protect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Guardian.Network.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+164/246 UniformEquilibrium/TopGuardianWeak.lean
+'UE.Game.Nested.Scheme.Correct.allows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.Scheme.factor_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+165/246 UniformEquilibrium/NestedScheme.lean
+'UE.Game.Completion.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Completion.index' depends on axioms: [propext, Classical.choice, Quot.sound]
+166/246 UniformEquilibrium/AllocationCompletion.lean
+'UE.Game.Event.descend_with' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Event.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+167/246 UniformEquilibrium/AllocationDescent.lean
+'UE.Game.Phase.Switch.Offers.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+168/246 UniformEquilibrium/AllocationOffers.lean
+'UE.Game.Saddle.Wall.compare_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+169/246 UniformEquilibrium/IndexSaddleCompare.lean
+'UE.Game.Guardian.Network.excludes_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Guardian.Network.first_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+170/246 UniformEquilibrium/TopGuardianMotion.lean
+'UE.Game.Nested.Scheme.Pressure.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+171/246 UniformEquilibrium/NestedRaw.lean
+'UE.Game.Completion.pending_floors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Completion.pending_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+172/246 UniformEquilibrium/BranchPending.lean
+'UE.Game.Event.Arrivals.rules' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Event.descend_arrivals' depends on axioms: [propext, Classical.choice, Quot.sound]
+173/246 UniformEquilibrium/AllocationObstruction.lean
+'UE.Game.Saddle.Wall.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+174/246 UniformEquilibrium/IndexSaddlePerturb.lean
+'UE.Game.Region.face_protected' depends on axioms: [propext, Classical.choice, Quot.sound]
+175/246 UniformEquilibrium/AllocationLiftControl.lean
+'UE.Game.Guardian.Contact.has_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Guardian.closed_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+176/246 UniformEquilibrium/TopGuardianArrival.lean
+'UE.Game.Nested.Scheme.tested' depends on axioms: [propext, Classical.choice, Quot.sound]
+177/246 UniformEquilibrium/NestedTest.lean
+'UE.Game.Descent.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+178/246 UniformEquilibrium/AllocationGlobal.lean
+179/246 UniformEquilibrium/AllocationLower.lean
+'UE.Game.Saddle.Wall.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Saddle.Wall.index' depends on axioms: [propext, Classical.choice, Quot.sound]
+180/246 UniformEquilibrium/IndexSaddle.lean
+'UE.Game.Phase.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+181/246 UniformEquilibrium/AllocationLift.lean
+'UE.Game.Guardian.Certificate.ascent' depends on axioms: [propext, Classical.choice, Quot.sound]
+182/246 UniformEquilibrium/TopGuardianAscent.lean
+'UE.Game.Guardian.Pruned.network' depends on axioms: [propext, Classical.choice, Quot.sound]
+183/246 UniformEquilibrium/TopGuardianRetain.lean
+'UE.Game.Guardian.Strict.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+184/246 UniformEquilibrium/TopGuardianTransfer.lean
+'UE.Game.Nested.Scheme.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+185/246 UniformEquilibrium/NestedFamily.lean
+'UE.Game.Descent.of_ascent' depends on axioms: [propext, Classical.choice, Quot.sound]
+186/246 UniformEquilibrium/AllocationBridge.lean
+'UE.Game.Phase.Switch.Lower.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Phase.Switch.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Phase.Switch.higher' depends on axioms: [propext, Classical.choice, Quot.sound]
+187/246 UniformEquilibrium/AllocationOrdered.lean
+'UE.Game.Guardian.Arrival.old_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+188/246 UniformEquilibrium/TopGuardianExtend.lean
+'UE.Game.Phase.Switch.Offers.Pair.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+189/246 UniformEquilibrium/TopGuardianPairs.lean
+'UE.Game.Saddle.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+190/246 UniformEquilibrium/IndexSaddleCount.lean
+191/246 UniformEquilibrium/NestedIncoming.lean
+'UE.Game.Nested.Scheme.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.Scheme.nearby' depends on axioms: [propext, Classical.choice, Quot.sound]
+192/246 UniformEquilibrium/NestedNearby.lean
+/private/tmp/fc7957-lean-replay.lybsxB/uniform-equilibrium-supplement/lean/UniformEquilibrium/NestedRates.lean:43:0: warning: automatically included section variable(s) unused in theorem `UE.Game.Nested.Scheme.Supported.sum`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'UE.Game.Nested.Scheme.Ready.passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+193/246 UniformEquilibrium/NestedRates.lean
+'UE.Game.Phase.Switch.supplies' depends on axioms: [propext, Classical.choice, Quot.sound]
+194/246 UniformEquilibrium/AllocationPool.lean
+'UE.Game.Guardian.Arrival.omitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+195/246 UniformEquilibrium/TopGuardianOmitted.lean
+'UE.Game.Phase.Switch.Offers.Pair.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Phase.Switch.Offers.Pair.connect' depends on axioms: [propext, Classical.choice, Quot.sound]
+196/246 UniformEquilibrium/TopGuardianProjection.lean
+/private/tmp/fc7957-lean-replay.lybsxB/uniform-equilibrium-supplement/lean/UniformEquilibrium/NestedIncomingSources.lean:44:31: warning: Variable name `F` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _F
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+197/246 UniformEquilibrium/NestedIncomingSources.lean
+'UE.Game.Nested.Incoming.weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.Scheme.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+198/246 UniformEquilibrium/NestedIncomingWeak.lean
+'UE.Game.Nested.Birth.ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+199/246 UniformEquilibrium/NestedBirthBase.lean
+'UE.Game.Nested.Scheme.Ready.prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
+200/246 UniformEquilibrium/NestedChange.lean
+'UE.Game.Phase.Switch.Restricted.wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+201/246 UniformEquilibrium/AllocationRestriction.lean
+'UE.Game.Guardian.Arrival.persist' depends on axioms: [propext, Classical.choice, Quot.sound]
+202/246 UniformEquilibrium/TopGuardianPersistence.lean
+'UE.Game.Phase.Switch.Offers.Pair.pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+203/246 UniformEquilibrium/TopGuardianPieces.lean
+'UE.Game.Nested.Incoming.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+204/246 UniformEquilibrium/NestedIncomingStrict.lean
+'UE.Game.Nested.Birth.carries_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.Birth.carries_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+205/246 UniformEquilibrium/NestedBirthIndex.lean
+'UE.Game.Nested.Device.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+206/246 UniformEquilibrium/NestedContract.lean
+'UE.Game.Phase.Switch.Offers.Pair.glued' depends on axioms: [propext, Classical.choice, Quot.sound]
+207/246 UniformEquilibrium/TopGuardianGlue.lean
+/private/tmp/fc7957-lean-replay.lybsxB/uniform-equilibrium-supplement/lean/UniformEquilibrium/NestedIncomingLift.lean:44:0: warning: automatically included section variable(s) unused in theorem `UE.Game.Nested.Incoming.strict_minmax`:
+  [∀ (s : S) (i : I), Nonempty (A s i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [∀ (s : S) (i : I), Nonempty (A s i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'UE.Game.Nested.Incoming.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.HasIncoming.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+208/246 UniformEquilibrium/NestedIncomingLift.lean
+'UE.Game.Nested.Birth.carries_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Phase.Birth.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+209/246 UniformEquilibrium/NestedBirth.lean
+'UE.Game.Nested.Scheme.Cut.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+210/246 UniformEquilibrium/NestedActivate.lean
+'UE.Game.Phase.Switch.Offers.Pair.arrival' depends on axioms: [propext, Classical.choice, Quot.sound]
+211/246 UniformEquilibrium/TopGuardianMerge.lean
+'UE.Game.Nested.HasIncoming.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+212/246 UniformEquilibrium/NestedIncomingCount.lean
+'UE.Game.Nested.Scheme.Cut.ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.Scheme.Cut.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+213/246 UniformEquilibrium/NestedCharge.lean
+'UE.Game.Phase.Switch.Offers.Pair.persists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Phase.Switch.Offers.Certified.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+214/246 UniformEquilibrium/TopGuardianPairing.lean
+'UE.Game.Nested.Scheme.Cut.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+215/246 UniformEquilibrium/NestedTransfer.lean
+'UE.Game.Guardian.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Guardian.ascent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Guardian.no_persistence' depends on axioms: [propext, Classical.choice, Quot.sound]
+216/246 UniformEquilibrium/TopGuardianBoundary.lean
+'UE.Game.Nested.Scheme.Link.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.Scheme.neutral_carries' depends on axioms: [propext, Classical.choice, Quot.sound]
+217/246 UniformEquilibrium/NestedLink.lean
+'UE.Game.Guardian.Arrival.restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+218/246 UniformEquilibrium/TopGuardianLifting.lean
+'UE.Game.Guardian.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+219/246 UniformEquilibrium/TopGuardianStart.lean
+'UE.Game.Nested.Scheme.Reduced.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+220/246 UniformEquilibrium/NestedCompress.lean
+/private/tmp/fc7957-lean-replay.lybsxB/uniform-equilibrium-supplement/lean/UniformEquilibrium/NestedRebase.lean:105:0: warning: automatically included section variable(s) unused in theorem `UE.Game.Nested.Scheme.Link.high`:
+  hr
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hr in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'UE.Game.Nested.Scheme.Link.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+221/246 UniformEquilibrium/NestedRebase.lean
+'UE.Game.Guardian.supplies_of_lifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+222/246 UniformEquilibrium/TopGuardianSupply.lean
+'UE.Game.Nested.Scheme.Link.change_hazard' depends on axioms: [propext, Classical.choice, Quot.sound]
+223/246 UniformEquilibrium/NestedMotion.lean
+'UE.Game.Guardian.arrivals' depends on axioms: [propext, Classical.choice, Quot.sound]
+224/246 UniformEquilibrium/TopGuardianIntegration.lean
+'UE.Game.Nested.File.Present.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+225/246 UniformEquilibrium/NestedRecord.lean
+'UE.Game.Nested.Sources.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+226/246 UniformEquilibrium/NestedIncomingDescent.lean
+'UE.Game.Nested.Scheme.same_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+227/246 UniformEquilibrium/NestedBlend.lean
+/private/tmp/fc7957-lean-replay.lybsxB/uniform-equilibrium-supplement/lean/UniformEquilibrium/NestedContact.lean:32:0: warning: automatically included section variable(s) unused in theorem `UE.Game.Nested.Scheme.Ready.relax`:
+  [∀ (s : S) (i : I), Nonempty (A s i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [∀ (s : S) (i : I), Nonempty (A s i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'UE.Game.Nested.Owner.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+228/246 UniformEquilibrium/NestedContact.lean
+'UE.Game.Nested.Birth.rise_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.Birth.Moving.ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+229/246 UniformEquilibrium/NestedBirthUpperData.lean
+'UE.Game.Nested.File.Frame.motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.File.Frame.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+230/246 UniformEquilibrium/NestedFrame.lean
+'UE.Game.Nested.sites_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.sites_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+231/246 UniformEquilibrium/NestedSites.lean
+'UE.Game.Nested.Birth.rise_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+232/246 UniformEquilibrium/NestedBirthUpperIndex.lean
+'UE.Game.Nested.File.Frame.move_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+233/246 UniformEquilibrium/NestedMoveLabels.lean
+'UE.Game.Nested.Birth.upper_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Phase.Birth.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+234/246 UniformEquilibrium/NestedBirthUpper.lean
+'UE.Game.Nested.File.Frame.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+235/246 UniformEquilibrium/NestedRebuild.lean
+'UE.Game.Nested.File.Frame.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+236/246 UniformEquilibrium/NestedNormalize.lean
+237/246 UniformEquilibrium/NestedAdvance.lean
+'UE.Game.Nested.sources_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+238/246 UniformEquilibrium/NestedObstacles.lean
+'UE.Game.Nested.File.Position.local_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+239/246 UniformEquilibrium/NestedShift.lean
+'UE.Game.Nested.File.Position.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+240/246 UniformEquilibrium/NestedCredit.lean
+'UE.Game.Nested.File.Position.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+241/246 UniformEquilibrium/NestedMatch.lean
+'UE.Game.Nested.File.Travel.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+242/246 UniformEquilibrium/NestedForward.lean
+'UE.Game.Nested.File.travel_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+243/246 UniformEquilibrium/NestedLimit.lean
+'UE.Game.Nested.File.ascent' depends on axioms: [propext, Classical.choice, Quot.sound]
+244/246 UniformEquilibrium/NestedAscent.lean
+'UE.Game.Nested.sources' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.uniform_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.uniform_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.uniform_equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+245/246 UniformEquilibrium/Existence.lean
+UE.Game.Target : Prop
+'UE.Game.stream_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.abel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.uniform_iff_statewise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.onePlan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Switching.Data.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Switching.System.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Switching.Row.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.ExitRatio.uniform_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.ExitRatio.conditional_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Detection.Tree.identification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Detection.Tree.stage_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Correction.Kernel.conditional_ic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Correction.Kernel.second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Correction.directional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.RareGroups.product_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Isolation.Model.neighborhood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Isolation.Model.isolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Witness.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Witness.mixtures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Witness.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Witness.omitted_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Discounted.value_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Discounted.value_boundedVariation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Discounted.punishment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Discounted.punishment_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.stage_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.offer_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.cost_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Feasible.shifted_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.potentials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.foundation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.occupation_statewise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Occupation.menu_statewise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Occupation.SafeOccupation.implementation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Occupation.SafeOccupation.statewise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Data.Inputs.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Potential.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Potential.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.exists_generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.landscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.MinimalExit.direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Block.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Block.rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Block.branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Block.representatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.Generic.finite_heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.Generic.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.Generic.regular_continuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.Minima.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Morse.Facing.weights_le_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Index.ind_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Index.ind_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Index.ind_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Index.rectangle_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Index.product_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Index.robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Data.Tuple.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Pending.transient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Block.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Top.minimal_coalition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Top.tilt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Top.Tests.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Guardian.statewise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Guardian.controller_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Guardian.noncontroller_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.uniform_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.bottom_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.Scheme.Cut.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.Scheme.Reduced.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.File.Frame.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.File.Position.local_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.File.Position.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.File.Travel.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.File.ascent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Phase.Birth.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.HasIncoming.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Guardian.arrivals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.Sources.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.Nested.sources' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.uniform_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.uniform_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.articleTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.Game.uniform_equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UE.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+246/246 UniformEquilibrium.lean
+'Paper.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+Statement.lean source SHA-256 d23780a9f22cacd3f9bf1164bc79669888a415d3ad75454473b37608f8cd05a7

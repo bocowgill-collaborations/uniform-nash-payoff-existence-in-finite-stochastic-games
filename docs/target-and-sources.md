@@ -1,6 +1,8 @@
 # Target and sources
 
-## The question
+**December 14, 2026.** Schiffner's theorem gives an affirmative answer to the frozen question below. The [independent replay](../verification/fc7957/README.md) proves the exact Lean proposition from the pinned FC source, along with its equivalent joint Cesàro and discounted formulation. The [current working target](uniform-subgame-perfection.md) adds uniform continuation incentives.
+
+## The original question
 
 Fix a nonempty finite set of players $I$, a nonempty finite set of states $S$, nonempty finite action sets $A_i(s)$, real stage payoffs $g_i(s,a)$, and transition laws $P(\cdot\mid s,a)$. Players see the current state and choose actions simultaneously. The realized actions and successor state are public. At every feasible public pre-action history, each player can use an arbitrary distribution over their available actions. The players' choices are conditionally independent given that history. The public record contains the game observations, with no added public signal or external correlating device.
 
@@ -51,7 +53,7 @@ The open issue links to [the statement PR #7964](https://github.com/google-deepm
 
 ## Literature boundaries
 
-A bounded source check on December 9, 2026 found the issue open and no general resolution. The sources below identify what would have to be extended. Earlier checks and campaign discussion are recorded in the [original research handoff](../archive/HANDOFF.md).
+The December 9, 2026 source check preceded Schiffner's release. The sources below record the earlier existence boundaries. Earlier checks and campaign discussion are recorded in the [original research handoff](../archive/HANDOFF.md).
 
 | Source | Scope and boundary |
 | --- | --- |
@@ -66,4 +68,4 @@ A bounded source check on December 9, 2026 found the issue open and no general r
 
 [Econ-1-A1, revision r1](https://we-solve.github.io/contributions/equilibrium-payoffs-in-finite-multiplayer-stochastic-games/attempt-1/r1/) is an October 9, 2026 exploration. It has a conditional state-flat vanishing-discount theorem, examples against additive-eigenpair and exact-block arguments, and a finite-deviation condition for the expected *pathwise* liminf payoff. The latter evaluates a bounded-duration deviation by the infinite tail payoff after returning to the prescribed strategy. It produces a separate profile for each cutoff. The unresolved step is one profile working for every cutoff at the given tolerance. The one-player wait-until-$K$ example has tail payoff one for each $K$ and tail payoff zero in the pointwise limit. Expected pathwise liminf, liminf of expected averages, and the FC inequalities are different tests.
 
-The campaign's [WeSolve comparison](../archive/wesolve-finite-deviation-comparison.md) gives a paper argument for a corresponding test for the exact FC target. All players evaluate the same selected empirical occupation. The auxiliary bounded stopping test uses the maximum of the planned continuation value and the physical minmax at the stopping state. It passes every fixed cutoff with a cutoff-dependent profile. The remaining requirement is a simultaneously valid profile with a common physical occupation and control of minmax steering. See the [occupation transfer](../archive/borel-occupation-transfer.md) and the [block-state-law obstruction](../archive/subsequence-block-state-law.md).
+The campaign's [WeSolve comparison](../archive/wesolve-finite-deviation-comparison.md) gives a paper argument for a corresponding test for the exact FC target. All players evaluate the same selected empirical occupation. The auxiliary bounded stopping test uses the maximum of the planned continuation value and the physical minmax at the stopping state. It passes every fixed cutoff with a cutoff-dependent profile. For this proof route, the remaining requirement was a simultaneously valid profile with a common physical occupation and control of minmax steering. See the [occupation transfer](../archive/borel-occupation-transfer.md) and the [block-state-law obstruction](../archive/subsequence-block-state-law.md).

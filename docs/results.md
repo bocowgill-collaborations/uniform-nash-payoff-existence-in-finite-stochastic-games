@@ -1,6 +1,10 @@
 # Results and verification
 
-The general existence question in Formal Conjectures #7957 is open in this project. The registered results give two ways to reformulate the full problem and two existence results for quitting games. The other results below have paper proofs, with the scope of any Lean checks indicated separately.
+## Verified general existence
+
+Yannik Ole Schiffner's proof answers Formal Conjectures #7957 in the affirmative. The independent Lean rebuild and Nanoda replay check the verbatim FC statement and its joint Cesàro and discounted version. The bridge uses the frozen FC trajectory law and extends every FC behavioral deviation to the upstream strategy model. [Schiffner's public release](https://doi.org/10.5281/zenodo.25130585) · [Independent verification and exact declarations](../verification/fc7957/README.md)
+
+The expected-liminf branch of #7958 is a direct paper corollary. The [December 14 findings](december-14-findings.md) give the argument and track the remaining refinements. The four registered campaign derivations below are separate results. The other results have paper proofs, with the scope of Lean checks indicated separately.
 
 ## Registered formalizations
 
@@ -15,14 +19,14 @@ Each release links to the immutable GitHub tree used for the registry entry. All
 
 ### Rational spline certificates
 
-The spline result supplies a test for a proposed counterexample against the full behavioral class. The [real-algebraic enumeration argument](../archive/piecewise-full-game-certificates.md#logical-scope) is a paper corollary of the equivalence and semialgebraic descriptions of the tests. It gives a search that would terminate if the general assertion were false. Running a bounded fragment of the search leaves that assertion open.
+Together with the verified existence theorem, the spline equivalence rules out a positive-margin certificate of failure of free existence in the original game class. The specified-payoff version still tests whether an individual target is attainable. These conclusions combine the mathematical statements of two separately pinned results. The [real-algebraic enumeration argument](../archive/piecewise-full-game-certificates.md#logical-scope) is a paper corollary of the equivalence and semialgebraic descriptions of the tests. It gives a search that would terminate if the general assertion were false. Running a bounded fragment of the search leaves that assertion open.
 
 ## December 11 results
 
 - **Equilibrium payoff sets and computation.** A fixed rational ordinary quitting game has undecidable prescribed uniform payoff membership. In a second rational game all welfare-maximizing uniform Nash payoff vectors are noncomputable, and the feasible welfare maximum is attained. A ten-player integer game gives a geometric witness: its payoff set is not a countable union of semialgebraic sets, and attaining a particular exposed subset requires private controller size to grow as accuracy improves. These are paper theorems. The two-clock marginal and corner calculations and the negative-part identity in the guarded construction have separate Lean checks. [Proofs, scopes, and filing order](palomar-submissions.md)
 - **Bounded continuation paths.** A ten-player example refutes the claim that every bounded path yields a compact semialgebraic viable set. A further result proves that deciding whether there is such a set is undecidable even if bounded paths are promised. The eight-player examples and earlier ten-player ring are useful controls. [Witness and checks](current-campaign.md#bounded-continuation-paths-and-selected-payoffs)
 - **Positive existence and behavioral results.** Two unrestricted controllers of absorption may coexist with arbitrarily many strategic selectors in a one-live-state game. Under irreducibility of safe play, the paper proof extends to multiple states, and with restrictions to three controllers. Other paper results separate known-horizon play from uniform equilibrium and give the exact absorption cost of a jointly controlled lottery. [Statements and proof links](palomar-submissions.md)
-- **Full conjecture.** A new exact transport formulation uses genuine successor prices at each physical state. A finite mesh with suitable bounds yields a strategy tree. A separate reduction restricts the original universal existence problem to deterministic unit-prize games with arbitrarily small positive total upper minmax and strictly slack feasible payoffs. Both are paper results. [Full-game routes and limitations](current-campaign.md#work-on-the-full-conjecture)
+- **Earlier existence routes.** An exact transport formulation uses genuine successor prices at each physical state. A finite mesh with suitable bounds yields a strategy tree. A separate reduction restricts the original universal existence problem to deterministic unit-prize games with arbitrarily small positive total upper minmax and strictly slack feasible payoffs. Both are paper results. [Full-game routes and limitations](current-campaign.md#work-on-the-full-conjecture)
 
 ## Paper existence results and Lean components
 

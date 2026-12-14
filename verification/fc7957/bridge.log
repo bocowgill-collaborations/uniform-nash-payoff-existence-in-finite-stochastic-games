@@ -1,0 +1,7 @@
+Lean (version 4.37.0-rc2, arm64-apple-darwin24.6.0, commit 97c12b4b3a30da846df0acb6ea9bedffa21428ea, Release)
+'FC7957Replay.expectedAverage_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FC7957Replay.uniform_equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FC7957Replay.joint_uniform_equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'StochasticUniformEquilibrium.uniform_equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
+

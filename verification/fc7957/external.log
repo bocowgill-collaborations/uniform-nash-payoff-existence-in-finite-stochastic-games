@@ -1,0 +1,6 @@
+Lean (version 4.37.0-rc2, arm64-apple-darwin24.6.0, commit 97c12b4b3a30da846df0acb6ea9bedffa21428ea, Release)
+
+Export 586393784 bytes, SHA-256 62a66ebcb19b9b76cd3f27ee56c64211c55f323428c95d7dd3634436bcf3c20d
+Checked 69243 declarations with no errors
+
+Nanoda checked the transitive proof of each requested endpoint.

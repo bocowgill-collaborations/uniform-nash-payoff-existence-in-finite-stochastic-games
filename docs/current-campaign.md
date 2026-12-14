@@ -1,10 +1,18 @@
 # Pick up the campaign
 
-**December 11, 2026.** The general conjecture remains open. The campaign is paused at the weekly usage threshold. This page is a starting point for a collaborator choosing a research or formalization task. The [frozen target](target-and-sources.md) gives the problem, source revisions and original Lean model. The [dated handoff](../archive/DEC11_VIABILITY_HANDOFF.md) and [research log](../archive/RESEARCH_PROGRESS.md) give the underlying record.
+**December 14, 2026.** Schiffner's theorem resolves [the original FC question](target-and-sources.md). The independently replayed proof and its adapter to the FC definitions are in the [verification record](../verification/fc7957/README.md). The [December 11 handoff](../archive/DEC11_VIABILITY_HANDOFF.md) and [research log](../archive/RESEARCH_PROGRESS.md) preserve the earlier campaign.
+
+## Active target
+
+The next working target is the unrestricted uniform branch of #7960. Start with the [exact statement](uniform-subgame-perfection.md#exact-target) and the [punishment continuation obligation](uniform-subgame-perfection.md#first-proof-obligation). Audit the source proof at the point where a monitored deviation installs a punishment. Keep the necessary bound on the deviator's payoff and test whether the players enforcing that bound have their own incentive to comply. A first benchmark is a game with one live state and several absorbing reward vectors.
+
+The [December 14 findings](december-14-findings.md) record the direct expected-liminf corollary, the other FC refinements, and the separate hidden-state and Borel-payoff directions. The blind hidden-state subclass has a paper transfer using the verified theorem. The bounded-path and specified-payoff work below remains a separate line of research.
 
 ## Work on the full conjecture
 
-The goal is a fixed payoff map and, for each accuracy, one physical strategy profile and one threshold working from every start against every unilateral behavioral deviation at every horizon above the threshold. The players randomize independently conditional on public history. Preserve the original minmaxs when pricing exits after a deviation. An honest continuation can use an already solved state at its verified payoff.
+**Archived #7957 routes.** The steps below describe the state of these particular proofs at the December 11 handoff. The independently verified existence theorem closes the universal question. The local estimates and known failure examples remain available when testing stronger results.
+
+The original goal was a fixed payoff map and, for each accuracy, one physical strategy profile and one threshold working from every start against every unilateral behavioral deviation at every horizon above the threshold. The players randomize independently conditional on public history. Preserve the original minmaxs when pricing exits after a deviation. An honest continuation can use an already solved state at its verified payoff.
 
 | Route | Start from | First unsettled step and test |
 | --- | --- | --- |
