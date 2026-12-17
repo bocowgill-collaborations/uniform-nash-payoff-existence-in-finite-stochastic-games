@@ -43,6 +43,8 @@ The game itself satisfies the exact target with live payoff $1$, using Risk and 
 
 ## One player selects whether to attempt absorption
 
+The [one-stopper theorem](uniform-subgame-perfection-one-stopper.md) now covers this entire class and a finite-state extension. The earlier alignment proof below gives the special case with one common weight.
+
 Consider one live state and a designated player $c$. Each of their safe actions keeps play live against every joint action of the other players. Each of their attempt actions $k$ has a positive success probability $\rho(k,j)$ against every tuple $j$ of the other players' actions. Write $\underline\rho>0$ for the minimum of these probabilities. The probability of success and the absorbing-state lottery on success can both depend arbitrarily on the full joint action. Stage payoffs are arbitrary. If there are no attempts, a stage Nash equilibrium suffices. If there are no safe actions, the uniform transience argument below applies. Assume both action types are available.
 
 For a product $x$, let $p_0$ be its attempt probability and $q$ its product of the other players' marginals. Write $y,z$ for $c$'s conditional safe and attempt mixtures when defined. Let $A_i$ be the mean live flow under $y,q$ and $B_i$ the mean prize conditional on success under $z,q$. Write $R_i(k,j)$ for the mean prize on success at $(k,j)$, so $B_i=\mathbb E_{z,q}[\rho R_i]/\mathbb E_{z,q}[\rho]$.

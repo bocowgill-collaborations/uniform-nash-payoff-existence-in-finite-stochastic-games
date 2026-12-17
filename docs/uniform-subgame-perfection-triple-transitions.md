@@ -149,4 +149,4 @@ Every core quote in a forward limit is at most $4+(3600-4)/3601<5$. Before the l
 
 ## Scope
 
-The remaining return problem concerns profiles avoiding opposite negative quotes, with triple phases that need not all be strict changes. A global exclusion or construction must account for neutral triples, the reappearance of a strict adjacent configuration after a low successor quote, and the survival-weighted replenishment of fifth payoff between costly changes. The [marked-triple criterion](uniform-subgame-perfection-triple-hazards.md#a-return-test-with-a-marked-triple) is equivalent to existence for the fixed benchmark. The opposite-pair and backward-interlude obstructions exclude particular kinds of return.
+The [degree argument](uniform-subgame-perfection-safe-degree.md) supplies calendars satisfying the [marked-triple criterion](uniform-subgame-perfection-triple-hazards.md#a-return-test-with-a-marked-triple) for the fixed benchmark. Their forward limits avoid opposite negative quotes. The backward-interlude obstruction restricts successive strict changes while allowing intervening neutral triples.

@@ -1,6 +1,18 @@
 # Verification for the FC #7960 campaign
 
-The [current handoff](../../docs/current-campaign.md#five-player-benchmark) states the open benchmark and the next endpoint-graph test. The [five-player replays](#exact-false-returns-in-first-exit-relaxations) check exact rational witnesses for limits of proposed edge constraints.
+The [degree argument](../../docs/uniform-subgame-perfection-safe-degree.md) proves the unrestricted Cesàro target for the strict five-player benchmark. The [five-player replays](#exact-false-returns-in-first-exit-relaxations) check exact rational witnesses for limits of proposed edge constraints.
+
+## Guard-loss game
+
+Run the following from the repository root using Python 3.10 or later with its standard library.
+
+~~~sh
+python3 -B verification/fc7960/guard_rotation.py
+~~~
+
+The [self-contained verifier](guard_rotation.py) stores the 233-symbol backward word and the exact decimal center. It uses outward integer intervals at precision $10^{-380}$, the derivative of the return map and a rational inverse to certify a zero inside a box of radius $10^{-185}$. The checks also certify all supports, waiting inequalities, collision probabilities and a lower bound on rival hazard over four rotations. The resulting period is 932. The [proof and full encoding](../../docs/uniform-subgame-perfection-guard-rotation.md) give the history and horizon comparisons for the guard-loss table at $M=3600$ and every $L\ge258$, including $L=M$. The guard's prize for joining a singleton differs from that of the strict benchmark.
+
+For $L=1$ the [rational replay](../../docs/uniform-subgame-perfection-guard-trap.md#rational-replay) uses Python's standard library. It checks the arithmetic for two specified quotes in the [backward trap proof](../../docs/uniform-subgame-perfection-guard-trap.md). The exclusion concerns neighborhoods of these quotes. Other starting prices remain available.
 
 ## Exact period-two test for the repaired quitting table
 
@@ -60,6 +72,6 @@ python3 -B verification/fc7960/strict_moment_pairwise.py
 python3 -B verification/fc7960/strict_moment_composition.py
 ```
 
-The first script checks two rational self-loops in aggregate relaxations and verifies the participation bounds that exclude them. The second checks a rational self-loop with the first two one-stage comparisons exact, the two-sided participation bounds, and an independent-product realization of its first-exit law. A deviation strictly improves on that realization. The aggregate law also violates the opposite-pair composition bound, which rules out every ordering of that same law as a limit of credible tails. The second script also enumerates the two independent copies of a four-date clock order and checks a profitable rule despite all five root always-Wait equalities. These computations concern proposed edge constraints. The exact five-player conjecture test remains open. [First encoding and scope](strict_construct_moment_loop.md) · [Second encoding](strict_moment_pairwise.py) · [Composition proof](../../docs/uniform-subgame-perfection-marked-moments.md#restrictions-on-the-composition-of-collision-mass) · [Clock-order proof](../../docs/uniform-subgame-perfection-clock-orders.md)
+The first script checks two rational self-loops in aggregate relaxations and verifies the participation bounds that exclude them. The second checks a rational self-loop with the first two one-stage comparisons exact, the two-sided participation bounds, and an independent-product realization of its first-exit law. A deviation strictly improves on that realization. The aggregate law also violates the opposite-pair composition bound, which rules out every ordering of that same law as a limit of credible tails. The second script also enumerates the two independent copies of a four-date clock order and checks a profitable rule despite all five root always-Wait equalities. These computations concern proposed edge constraints. [First encoding and scope](strict_construct_moment_loop.md) · [Second encoding](strict_moment_pairwise.py) · [Composition proof](../../docs/uniform-subgame-perfection-marked-moments.md#restrictions-on-the-composition-of-collision-mass) · [Clock-order proof](../../docs/uniform-subgame-perfection-clock-orders.md)
 
 The third script checks a rational self-loop that also satisfies the collision composition and independent-product moment bounds. Its first 25 dates pass exact incentive comparisons. Its literal realization has an immediate deviation gain greater than $2/25$ at date 26. The tail would need positive triple mass to cross the indicated adjacent quotes, so every timing of its zero-triple tail law is excluded. The example meets the strict guard at $\theta=1/1000000$ and uses a mark threshold at most $1/200000$ and a collision floor at most $1/500000$, permissible weakenings of the structural constants. [Third encoding](strict_moment_composition.py) · [Triple-mass bound](../../docs/uniform-subgame-perfection-marked-moments.md#a-tail-must-spend-triple-mass-to-break-a-strict-adjacent-configuration)

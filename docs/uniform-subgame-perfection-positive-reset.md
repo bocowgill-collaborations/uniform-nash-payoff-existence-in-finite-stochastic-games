@@ -72,4 +72,4 @@ Set $\alpha=\min(a,c,f)>0$. Every unilateral deviation leaves a rival whose prob
 
 At $M=3600$ the sufficient threshold is $128951600/5530462173<0.024$. For every fixed $b>0$, the construction applies for all sufficiently large $M$ since $m b_m\to80$.
 
-The exact target at $b=1/100000$ and $M=3600$ remains open. A period-independent regret bound now excludes calendars limited to two core actors per phase. The next test is whether blocks with substantial triple phases can return under the collision budget with vanishing paired-payoff regret. [Core hazard bounds](uniform-subgame-perfection-triple-hazards.md) · [Stationary gap](uniform-subgame-perfection-global-selection.md#a-strictly-preferred-solo-price-remains)
+At $b=1/100000$ and $M=3600$, the [degree argument](uniform-subgame-perfection-safe-degree.md) gives periodic calendars with vanishing all-phase regret. A period-independent regret bound excludes calendars limited to two core actors per phase. [Core hazard bounds](uniform-subgame-perfection-triple-hazards.md) · [Stationary gap](uniform-subgame-perfection-global-selection.md#a-strictly-preferred-solo-price-remains)
